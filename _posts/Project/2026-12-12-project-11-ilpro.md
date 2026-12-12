@@ -1,5 +1,5 @@
 ---
-title: CKA 63% 할인 이벤트
+title: CKA 65% 할인 이벤트
 description:
 date: 2026-12-12
 series: Project
