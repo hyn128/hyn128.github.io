@@ -4,6 +4,36 @@
       
       
       {
+        "title": "CKA 63% 할인 이벤트",
+        "url": "/project-11/",
+        "description": "",
+        "thumbnail": null,
+        "tags": ["Project","Orbit","Network"],
+        "series_key": "project",
+        "series_title": "Project",
+        "date_label": "2026년 12월 12일",
+        "reading_time_label": "1분 읽기",
+        "search": "cka 63% 할인 이벤트  project orbit network project"
+      },
+    
+      
+      
+      {
+        "title": "역할별 구역과 계층형 주소로 ORBIT 네트워크 다시 설계하기",
+        "url": "/project-10-orbit-network-zone-redesign/",
+        "description": "내부망 하나에 astra가 모든 역할을 맡던 구성을, 방화벽 쌍과 nginx 쌍, Main과 Sub 클러스터를 기준으로 역할별 구역으로 나누고, 이름과 주소 끝자리만 보고 위치와 용도를 알 수 있도록 주소 체계를 다시 설계한 과정",
+        "thumbnail": null,
+        "tags": ["Project","Orbit","Network"],
+        "series_key": "project",
+        "series_title": "Project",
+        "date_label": "2026년 11월 17일",
+        "reading_time_label": "9분 읽기",
+        "search": "역할별 구역과 계층형 주소로 orbit 네트워크 다시 설계하기 내부망 하나에 astra가 모든 역할을 맡던 구성을, 방화벽 쌍과 nginx 쌍, main과 sub 클러스터를 기준으로 역할별 구역으로 나누고, 이름과 주소 끝자리만 보고 위치와 용도를 알 수 있도록 주소 체계를 다시 설계한 과정 project orbit network project"
+      },
+    
+      
+      
+      {
         "title": "모니터링 화면을 내부 전용 서비스 이름으로 접속하기 위해 nginx 리버스 프록시와 Let's Encrypt 와일드카드 인증서 구성하기",
         "url": "/project-9-orbit-internal-reverse-proxy-letsencrypt/",
         "description": "VM마다 주소와 포트가 달랐던 모니터링 화면을 공개하지 않고 팀원만 서비스 이름으로 접속하도록 astra에 내부 전용 nginx 리버스 프록시를 두고, 방화벽 체인과 Tailscale 정책으로 입구를 astra 하나로 좁힌 뒤, 자체 서명 인증서의 브라우저 경고를 Let's Encrypt DNS-01 와일드카드 인증서와 자동 갱신으로 없앤 과정",

@@ -1,4 +1,617 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko-KR"><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="https://hyn128.site/feed.xml" rel="self" type="application/atom+xml" /><link href="https://hyn128.site/" rel="alternate" type="text/html" hreflang="ko-KR" /><updated>2026-12-12T04:38:30+09:00</updated><id>https://hyn128.site/feed.xml</id><title type="html">renamed.log</title><subtitle>키보드가 망가지도록 공부하기</subtitle><entry><title type="html">모니터링 화면을 내부 전용 서비스 이름으로 접속하기 위해 nginx 리버스 프록시와 Let’s Encrypt 와일드카드 인증서 구성하기</title><link href="https://hyn128.site/project-9-orbit-internal-reverse-proxy-letsencrypt/" rel="alternate" type="text/html" title="모니터링 화면을 내부 전용 서비스 이름으로 접속하기 위해 nginx 리버스 프록시와 Let’s Encrypt 와일드카드 인증서 구성하기" /><published>2026-11-10T00:00:00+09:00</published><updated>2026-11-10T00:00:00+09:00</updated><id>https://hyn128.site/project-9-orbit-internal-reverse-proxy-letsencrypt</id><content type="html" xml:base="https://hyn128.site/project-9-orbit-internal-reverse-proxy-letsencrypt/"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko-KR"><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="https://hyn128.site/feed.xml" rel="self" type="application/atom+xml" /><link href="https://hyn128.site/" rel="alternate" type="text/html" hreflang="ko-KR" /><updated>2026-12-12T10:52:41+09:00</updated><id>https://hyn128.site/feed.xml</id><title type="html">renamed.log</title><subtitle>키보드가 망가지도록 공부하기</subtitle><entry><title type="html">CKA 63% 할인 이벤트</title><link href="https://hyn128.site/project-11/" rel="alternate" type="text/html" title="CKA 63% 할인 이벤트" /><published>2026-12-12T00:00:00+09:00</published><updated>2026-12-12T00:00:00+09:00</updated><id>https://hyn128.site/project-11-</id><content type="html" xml:base="https://hyn128.site/project-11/"><![CDATA[<h3 id="-2026-겨울방학-kubernetes-자격증-특별-할인-프로모션"><strong>🎄 2026 겨울방학 Kubernetes 자격증 특별 할인 프로모션</strong></h3>
+
+<p>Kubernetes와 리눅스 자격증을 준비하고 계신 분들에게 좋은 소식 공유합니다!</p>
+
+<p>일프로와 프로그래머스가 함께 역대급 할인 이벤트를 진행해요.</p>
+
+<p><strong>​</strong></p>
+
+<h4 id="-이벤트-혜택"><strong>🎁 이벤트 혜택</strong></h4>
+
+<p><a href="https://inf.run/Qhs5y">CKAD,</a> <a href="https://inf.run/iADwz">CKA,</a> <a href="https://inf.run/aXizN">CKS</a> 인프런 강의 35% 할인</p>
+
+<p>CKAD, CKA, CKS, LFCA, LFCS, RVFA 자격증 시험 바우처 65% 할인</p>
+
+<p><strong>​</strong></p>
+
+<h4 id="-자격증-시험-응시료"><strong>💰 자격증 시험 응시료</strong></h4>
+
+<p>CKAD, CKA, CKS, LFCS : 690,000원 → 241,500원</p>
+
+<p>LFCA, RVFA : 390,000원 → 136,500원</p>
+
+<p><strong>​</strong></p>
+
+<h4 id="-이벤트-기간"><strong>📅 이벤트 기간</strong></h4>
+
+<p>2026년 12월 1일 ~ 12월 31일</p>
+
+<p><strong>​</strong></p>
+
+<h4 id="-참여-대상"><strong>👥 참여 대상</strong></h4>
+
+<p>일프로의 인프런 CKAD, CKA, CKS 강의 수강생 (기존 및 신규 수강생 모두 참여 가능)</p>
+
+<p><strong>​</strong></p>
+
+<p><strong>🔥 선착순 각 200명 한정! (조기마감 가능)</strong></p>
+
+<p>올해가 가기 전 Kubernetes 자격증 취득에 도전해 보시는 건 어떨까요?</p>
+
+<p><strong>​</strong></p>
+
+<p><strong>👇 이벤트 상세 내용 및 참여 방법</strong></p>
+
+<p><a href="https://cafe.naver.com/kubeops/1167"><strong>https://cafe.naver.com/kubeops/1167</strong></a></p>
+
+<p><strong>​</strong></p>
+
+<p>※ 본 게시물은 할인 이벤트 참여를 위해 공유한 글입니다.</p>
+
+<p><strong>​</strong></p>
+
+<p><strong>태</strong></p>]]></content><author><name></name></author><category term="Project" /><category term="Orbit" /><category term="Network" /><summary type="html"><![CDATA[🎄 2026 겨울방학 Kubernetes 자격증 특별 할인 프로모션]]></summary></entry><entry><title type="html">역할별 구역과 계층형 주소로 ORBIT 네트워크 다시 설계하기</title><link href="https://hyn128.site/project-10-orbit-network-zone-redesign/" rel="alternate" type="text/html" title="역할별 구역과 계층형 주소로 ORBIT 네트워크 다시 설계하기" /><published>2026-11-17T00:00:00+09:00</published><updated>2026-11-17T00:00:00+09:00</updated><id>https://hyn128.site/project-10-orbit-network-zone-redesign</id><content type="html" xml:base="https://hyn128.site/project-10-orbit-network-zone-redesign/"><![CDATA[<blockquote>
+  <h3 id="들어가며">들어가며</h3>
+
+  <p>지금까지 ORBIT 인프라는 내부망 <code class="language-plaintext highlighter-rouge">10.0.0.0/24</code> 하나에 모든 장비를 두고, astra 한 대가 게이트웨이와 NAT, Tailscale subnet router, Vault, 모니터링 VM 호스트, nginx 리버스 프록시까지 맡는 구조였습니다. 이번에 팀이 11/14에 정한 아키텍처 그림(방화벽 쌍, 중앙 nginx 쌍, 서비스별 nginx 쌍, Main과 Sub 클러스터)을 기준으로, 백엔드 중심이던 구성을 인프라 중심으로 다시 짜게 되었습니다. 이 글은 그 과정에서 네트워크를 역할별 구역으로 나누고 주소 체계를 다시 정한 설계 기록이며, 아직 적용하기 전의 추천안이라 실제 적용과 검증은 다음 글에서 다룰 예정입니다.</p>
+</blockquote>
+
+<p>글에서 사용하는 호스트 이름과 역할은 다음과 같습니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>호스트 이름</th>
+      <th>기기</th>
+      <th>역할</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>astra</td>
+      <td>데스크탑 (12스레드, 62GiB)</td>
+      <td>외부 출입, NAT, Tailscale subnet router, 방화벽 쌍과 nginx 쌍 VM, <code class="language-plaintext highlighter-rouge">vault</code>, <code class="language-plaintext highlighter-rouge">secure</code> VM 호스트</td>
+    </tr>
+    <tr>
+      <td>sol</td>
+      <td>갤럭시북</td>
+      <td>CDN-Main 클러스터</td>
+    </tr>
+    <tr>
+      <td>mercury</td>
+      <td>노트북</td>
+      <td>CDN-Sub 클러스터</td>
+    </tr>
+    <tr>
+      <td>vesper</td>
+      <td>노트북</td>
+      <td>OTA-Main 클러스터</td>
+    </tr>
+    <tr>
+      <td>terra</td>
+      <td>갤럭시북</td>
+      <td>OTA-Sub 클러스터</td>
+    </tr>
+    <tr>
+      <td>luna</td>
+      <td>갤럭시북 (32GB)</td>
+      <td>관제. <code class="language-plaintext highlighter-rouge">log</code>, <code class="language-plaintext highlighter-rouge">metric</code> VM 호스트</td>
+    </tr>
+    <tr>
+      <td>io</td>
+      <td>홈서버</td>
+      <td>부하 발생기. astra에 직결</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="1-아이디어">1. 아이디어</h2>
+
+<blockquote>
+  <p>내부망 하나에 모든 장비가 서로 바로 닿고, astra 호스트 하나가 출입과 보안, 서비스 입구를 모두 맡고 있었습니다.</p>
+
+  <p>이를 역할별 구역으로 나누고 구역 사이는 방화벽 쌍을 지나도록 바꾸고, 장비 이름과 주소만 보고도 어디에서 무슨 일을 하는지 알 수 있도록 주소 체계를 다시 정하는 것을 목표로 정했습니다.</p>
+</blockquote>
+
+<h3 id="1-기존-구성">1) 기존 구성</h3>
+
+<p>기존 구성은 10/23에 정한 구조로, 스위치 하나에 물리 호스트 5대를 <code class="language-plaintext highlighter-rouge">10.0.0.0/24</code> 대역으로 묶고 astra를 게이트웨이로 두었습니다. 이후 모니터링 VM 3대(<code class="language-plaintext highlighter-rouge">efk</code>, <code class="language-plaintext highlighter-rouge">lgtm</code>, <code class="language-plaintext highlighter-rouge">wazuh</code>)를 astra 위에 같은 대역으로 붙였고, Vault와 nginx 리버스 프록시도 astra 호스트에 직접 올렸습니다.</p>
+
+<p>이 구성은 빠르게 쌓아 올리기에는 편했지만, 장비가 늘 때마다 같은 대역에 번호를 하나씩 이어 붙이다 보니 주소만 보고는 그 장비가 노드인지 VM인지, 서비스 경로에 있는지 관제용인지 알 수 없었습니다. 또한 astra 호스트가 하이퍼바이저와 NAT, Tailscale, Vault, nginx를 모두 맡고 있어서, 호스트 하나가 뚫리면 출입과 비밀값 저장소가 함께 노출되는 구조였습니다.</p>
+
+<h3 id="2-환경의-제약">2) 환경의 제약</h3>
+
+<p>재설계는 지금 가진 장비와 강의실 환경 안에서 해야 했습니다.</p>
+
+<ul>
+  <li>
+    <p>스위치(ipTIME H8008R-IGMP, 8포트)는 VLAN을 지원하지 않아, 구역을 VLAN으로 나눌 수 없습니다.</p>
+  </li>
+  <li>
+    <p>강의실 라우터는 건물에서 관리하고, 외부 출입은 와이파이 예약 주소 하나(astra)로만 받습니다.</p>
+  </li>
+  <li>
+    <p>장비는 데스크탑 1대와 노트북 5대, 부하 발생용 홈서버 1대뿐이라, 방화벽과 nginx 쌍은 별도 장비 없이 astra 위의 VM으로 만들어야 합니다.</p>
+  </li>
+</ul>
+
+<p>따라서 물리적인 분리 대신 대역과 방화벽 게이트웨이로 구역을 나누고, 쌍으로 두는 장비는 모두 VM으로 만드는 방향으로 범위를 정했습니다.</p>
+
+<h3 id="3-설계-원칙">3) 설계 원칙</h3>
+
+<p>설계를 시작하면서 세 가지 원칙을 먼저 정했습니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>원칙</th>
+      <th>내용</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>이름만 보고 위치와 용도를 알 수 있도록 하기</td>
+      <td>VM 이름에 구역과 역할을 넣고, 물리 호스트는 끝자리를 200번대로 고정</td>
+    </tr>
+    <tr>
+      <td>주소는 계층적으로 설계</td>
+      <td><code class="language-plaintext highlighter-rouge">10.&lt;영역&gt;.&lt;구역&gt;.&lt;호스트&gt;</code>, 구역마다 끝자리 규칙을 같게</td>
+    </tr>
+    <tr>
+      <td>구역 사이는 방화벽을 지나도록</td>
+      <td>호스트 IP는 관리 구역에만 두고, 다른 구역 사이 통신은 방화벽 쌍이 라우팅</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="2-장비와-역할">2. 장비와 역할</h2>
+
+<p>물리 호스트는 astra와 노트북 5대, io로 정했고, 기존 Control Plane이던 polaris는 이번 설계에서 뺐습니다. 노트북 4대는 서비스마다 Main과 Sub 클러스터를 하나씩 맡고, luna는 관제 노트북으로 둡니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>물리 호스트</th>
+      <th>번호</th>
+      <th>하는 일</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>astra</td>
+      <td>200</td>
+      <td>외부 출입, NAT, Tailscale subnet router, <code class="language-plaintext highlighter-rouge">vault</code> VM, 방화벽 쌍, nginx 쌍 3개, <code class="language-plaintext highlighter-rouge">secure</code></td>
+    </tr>
+    <tr>
+      <td>sol</td>
+      <td>201</td>
+      <td>CDN-Main 클러스터</td>
+    </tr>
+    <tr>
+      <td>mercury</td>
+      <td>202</td>
+      <td>CDN-Sub 클러스터</td>
+    </tr>
+    <tr>
+      <td>vesper</td>
+      <td>203</td>
+      <td>OTA-Main 클러스터</td>
+    </tr>
+    <tr>
+      <td>terra</td>
+      <td>204</td>
+      <td>OTA-Sub 클러스터</td>
+    </tr>
+    <tr>
+      <td>luna</td>
+      <td>205</td>
+      <td><code class="language-plaintext highlighter-rouge">log</code>, <code class="language-plaintext highlighter-rouge">metric</code></td>
+    </tr>
+    <tr>
+      <td>io</td>
+      <td>206</td>
+      <td>부하 발생기. astra 두 번째 유선 NIC에 직결</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>쌍으로 두는 장비는 모두 active, standby 구성이고, 이름이 <code class="language-plaintext highlighter-rouge">-1</code>로 끝나는 쪽이 평소 active를 맡습니다. 펌웨어 원본(S3)과 DB(RDS)는 AWS에 두고 클러스터에서 접근합니다.</p>
+
+<p>nginx는 두 층으로 나눴습니다. 중앙 쌍(<code class="language-plaintext highlighter-rouge">rp-core-1</code>, <code class="language-plaintext highlighter-rouge">rp-core-2</code>)이 TLS를 풀고 도메인을 보고 CDN과 OTA로 나누고, 그 뒤의 CDN 쌍(<code class="language-plaintext highlighter-rouge">rp-cdn-1</code>, <code class="language-plaintext highlighter-rouge">rp-cdn-2</code>)과 OTA 쌍(<code class="language-plaintext highlighter-rouge">rp-ota-1</code>, <code class="language-plaintext highlighter-rouge">rp-ota-2</code>)이 Main 클러스터로 보내다가 Main이 응답하지 않으면 Sub 클러스터로 넘기도록 했습니다.</p>
+
+<blockquote>
+  <p><strong>nginx를 두 층으로 나눈 이유</strong></p>
+
+  <p>중앙 nginx 한 층에서 모든 클러스터 전환까지 맡기면, 인증서와 도메인 분기 설정에 서비스별 Main, Sub 전환 설정이 섞이게 됩니다. 반면 TLS 종료와 도메인 분기는 중앙 쌍이, 클러스터 전환은 서비스별 쌍이 맡게 하면 한 서비스의 전환 설정을 바꿀 때 다른 서비스와 인증서 설정을 건드리지 않아도 되므로, 11/14 아키텍처 그림대로 두 층으로 나누는 것이 적절하다고 판단했습니다.</p>
+</blockquote>
+
+<h2 id="3-구역">3. 구역</h2>
+
+<h3 id="1-영역과-구역">1) 영역과 구역</h3>
+
+<p>주소는 둘째 자리의 영역과 셋째 자리의 구역, 두 단계로 나눴습니다. 영역은 장비가 어디에 있느냐로, 구역은 그 안에서 무슨 역할을 하느냐로 나눕니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>영역</th>
+      <th>구역</th>
+      <th>대역</th>
+      <th>들어가는 것</th>
+      <th>나눈 이유</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>On-Premise (<code class="language-plaintext highlighter-rouge">10.10.0.0/16</code>)</td>
+      <td>관리</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.0.0/24</code></td>
+      <td>물리 호스트, <code class="language-plaintext highlighter-rouge">vault</code></td>
+      <td>장비 자체에 접속하는 주소</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>바깥</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.10.0/24</code></td>
+      <td>astra 바깥 다리, io, 방화벽 VIP</td>
+      <td>방화벽 앞. 아직 걸러지지 않은 트래픽</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>리버스 프록시</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.20.0/24</code></td>
+      <td>nginx 쌍 3개와 VIP</td>
+      <td>방화벽 바로 뒤의 입구</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>Observability</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.30.0/24</code></td>
+      <td><code class="language-plaintext highlighter-rouge">log</code>, <code class="language-plaintext highlighter-rouge">metric</code>, <code class="language-plaintext highlighter-rouge">secure</code></td>
+      <td>서비스가 멈춰도 계속 봐야 해서 측정 대상과 분리</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>클러스터</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.41.0/24</code>, <code class="language-plaintext highlighter-rouge">10.10.42.0/24</code>, <code class="language-plaintext highlighter-rouge">10.10.51.0/24</code>, <code class="language-plaintext highlighter-rouge">10.10.52.0/24</code></td>
+      <td>클러스터 하나씩</td>
+      <td>41 CDN-Main, 42 CDN-Sub, 51 OTA-Main, 52 OTA-Sub</td>
+    </tr>
+    <tr>
+      <td>AWS (<code class="language-plaintext highlighter-rouge">10.20.0.0/16</code>)</td>
+      <td>VPC</td>
+      <td><code class="language-plaintext highlighter-rouge">10.20.0.0/16</code></td>
+      <td>S3, RDS</td>
+      <td>나중에 VPN으로 이을 때 온프레미스와 겹치지 않도록 미리 비워 둠</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>구역은 하는 일로 보면 세 쪽으로 나뉩니다. 바깥, 리버스 프록시, 클러스터는 차량 요청이 지나가는 OTA 서비스 경로라 여기가 멈추면 업데이트도 멈추게 되고, Observability는 관제만 하므로 여기가 멈춰도 서비스는 계속 돌아갑니다. 마지막으로 관리 구역은 운영자가 장비 자체에 들어가는 경로로 두었습니다.</p>
+
+<blockquote>
+  <p><strong>Observability를 서비스 경로 밖에 둔 이유</strong></p>
+
+  <p>관제 스택이 서비스와 같은 경로에 있으면, 장애나 부하 시험으로 서비스 경로가 막혔을 때 정작 그 상황을 봐야 할 화면과 수집도 같이 막히게 됩니다. 따라서 각 서버의 수집기만 방화벽을 지나 Observability로 데이터를 보내고, nginx는 거치지 않도록 해서 측정 대상과 측정 도구를 떼어 두는 것이 맞다고 판단했습니다.</p>
+</blockquote>
+
+<h3 id="2-vlan-없이-대역으로만-나눈-구역">2) VLAN 없이 대역으로만 나눈 구역</h3>
+
+<p>처음에는 구역마다 VLAN을 두려고 했지만, 스위치가 VLAN을 지원하지 않아 11/16에 VLAN 없이 대역으로만 나누기로 정했습니다. 같은 스위치에 있어도 정상적으로 설정된 호스트는 다른 대역으로 갈 때 게이트웨이인 방화벽을 지나게 되고, 각 호스트의 방화벽이 다른 대역과의 직접 통신을 한 번 더 막도록 했습니다.</p>
+
+<blockquote>
+  <p><strong>물리 격리까지 하지 않은 이유</strong></p>
+
+  <p>대역으로만 나누면 root 권한으로 다른 대역 주소를 직접 붙이는 경우에는 방화벽을 우회할 수 있습니다. 하지만 팀원 5명이 모두 sudo를 가진 지금 구성에서 막으려는 것은 실수와 한 대가 뚫렸을 때 옆으로 번지는 것이고, 이 범위라면 구역 분리와 각 호스트 방화벽으로 충분하다고 판단했습니다. 802.1Q를 지원하는 스위치로 교체하면 포트마다 VLAN을 정해 물리적으로 막을 수 있지만, 지금은 장비를 바꾸는 비용에 비해 얻는 것이 적다고 보고 보류했습니다.</p>
+</blockquote>
+
+<h3 id="3-방화벽-쌍의-위치">3) 방화벽 쌍의 위치</h3>
+
+<p>방화벽 쌍(<code class="language-plaintext highlighter-rouge">fw-1</code>, <code class="language-plaintext highlighter-rouge">fw-2</code>)은 구역 하나에 들어가는 장비가 아니라, 모든 구역에 한 발씩 걸친 라우터로 두었습니다. 같은 구역 안에서는 바로 통신하고, 다른 구역으로 갈 때는 그 구역의 게이트웨이인 방화벽 VIP(<code class="language-plaintext highlighter-rouge">.254</code>)를 지나게 됩니다.</p>
+
+<p>방화벽 소프트웨어는 Ubuntu VM에 nftables, keepalived, conntrackd를 올리는 방식을 기준으로 설계했지만, 아직 확정하지는 않았습니다.</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">nftables</code> : 구역 사이 패킷 필터와 주소 변환</li>
+  <li><code class="language-plaintext highlighter-rouge">keepalived</code> : VRRP로 active가 죽으면 standby가 VIP를 넘겨받음</li>
+  <li><code class="language-plaintext highlighter-rouge">conntrackd</code> : 두 방화벽의 연결 추적 상태를 맞춰, VIP가 넘어가도 진행 중인 연결이 끊기지 않게 함</li>
+</ul>
+
+<h2 id="4-주소-규칙">4. 주소 규칙</h2>
+
+<h3 id="1-끝자리-규칙">1) 끝자리 규칙</h3>
+
+<p>모든 구역이 같은 끝자리 규칙을 쓰도록 해서, 끝자리만 보면 그 주소가 무엇인지 알 수 있게 했습니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>끝자리</th>
+      <th>쓰임</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">.1</code>부터</td>
+      <td>VM. 구역 안에서 1부터 순서대로</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">.100</code>부터</td>
+      <td>VIP</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">.200</code> ~ <code class="language-plaintext highlighter-rouge">.206</code></td>
+      <td>물리 호스트. 어느 구역이든 같은 번호</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">.252</code>, <code class="language-plaintext highlighter-rouge">.253</code></td>
+      <td><code class="language-plaintext highlighter-rouge">fw-1</code>, <code class="language-plaintext highlighter-rouge">fw-2</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">.254</code></td>
+      <td>방화벽 VIP. 그 구역의 게이트웨이</td>
+    </tr>
+  </tbody>
+</table>
+
+<blockquote>
+  <p><strong>물리 호스트 번호를 모든 구역에서 같게 한 이유</strong></p>
+
+  <p>기존에는 노드마다 유선 주소와 와이파이 주소의 끝자리가 달라 번호를 맞추는 작업을 한 번 했었는데, 구역이 여러 개로 늘어나면 같은 문제가 구역 수만큼 생기게 됩니다. 따라서 astra는 어느 구역에서든 <code class="language-plaintext highlighter-rouge">.200</code>, io는 <code class="language-plaintext highlighter-rouge">.206</code>처럼 물리 호스트 번호를 고정해서, 대역이 달라도 끝자리만 보면 어느 장비인지 알 수 있도록 했습니다.</p>
+</blockquote>
+
+<p>클러스터 안의 대역도 구역 번호를 따르도록 해서, Pod 대역은 <code class="language-plaintext highlighter-rouge">10.1xx.0.0/16</code>, Service 대역은 <code class="language-plaintext highlighter-rouge">10.2xx.0.0/16</code>(<code class="language-plaintext highlighter-rouge">xx</code>는 41, 42, 51, 52)으로 정했습니다.</p>
+
+<h3 id="2-주소표">2) 주소표</h3>
+
+<p>위 규칙을 적용한 주요 주소는 다음과 같습니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>이름</th>
+      <th>주소</th>
+      <th>위치</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>물리 호스트</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.0.200</code> ~ <code class="language-plaintext highlighter-rouge">.205</code></td>
+      <td>astra ~ luna</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">vault</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.0.1</code></td>
+      <td>astra 위 VM</td>
+    </tr>
+    <tr>
+      <td>astra 바깥 다리</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.10.200</code></td>
+      <td>NAT</td>
+    </tr>
+    <tr>
+      <td>io</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.10.206</code></td>
+      <td>astra 직결, 관리 주소 없음</td>
+    </tr>
+    <tr>
+      <td>방화벽 VIP (바깥)</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.10.254</code></td>
+      <td>astra가 들어온 요청을 넘기는 곳</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">fw-1</code>, <code class="language-plaintext highlighter-rouge">fw-2</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.x.252</code>, <code class="language-plaintext highlighter-rouge">10.10.x.253</code></td>
+      <td>구역마다 하나씩</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">rp-core-1</code>, <code class="language-plaintext highlighter-rouge">rp-core-2</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.20.1</code>, <code class="language-plaintext highlighter-rouge">.2</code></td>
+      <td>중앙 nginx 쌍</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">rp-cdn-1</code>, <code class="language-plaintext highlighter-rouge">rp-cdn-2</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.20.3</code>, <code class="language-plaintext highlighter-rouge">.4</code></td>
+      <td>CDN nginx 쌍</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">rp-ota-1</code>, <code class="language-plaintext highlighter-rouge">rp-ota-2</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.20.5</code>, <code class="language-plaintext highlighter-rouge">.6</code></td>
+      <td>OTA nginx 쌍</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">vip-rp-svc</code>, <code class="language-plaintext highlighter-rouge">vip-rp-int</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.20.100</code>, <code class="language-plaintext highlighter-rouge">.101</code></td>
+      <td>서비스 입구, 관제 화면 입구(Tailscale 전용)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">vip-rp-cdn</code>, <code class="language-plaintext highlighter-rouge">vip-rp-ota</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.20.102</code>, <code class="language-plaintext highlighter-rouge">.103</code></td>
+      <td>서비스별 nginx 쌍 입구</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">log</code>, <code class="language-plaintext highlighter-rouge">metric</code>, <code class="language-plaintext highlighter-rouge">secure</code></td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.30.1</code>, <code class="language-plaintext highlighter-rouge">.2</code>, <code class="language-plaintext highlighter-rouge">.3</code></td>
+      <td><code class="language-plaintext highlighter-rouge">log</code>, <code class="language-plaintext highlighter-rouge">metric</code>은 luna, <code class="language-plaintext highlighter-rouge">secure</code>는 astra 위 VM</td>
+    </tr>
+    <tr>
+      <td>클러스터 VM</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.4x.1</code> ~ <code class="language-plaintext highlighter-rouge">.3</code>, <code class="language-plaintext highlighter-rouge">10.10.5x.1</code> ~ <code class="language-plaintext highlighter-rouge">.3</code></td>
+      <td>cp <code class="language-plaintext highlighter-rouge">.1</code>, w1 <code class="language-plaintext highlighter-rouge">.2</code>, w2 <code class="language-plaintext highlighter-rouge">.3</code></td>
+    </tr>
+    <tr>
+      <td>클러스터 입구 VIP</td>
+      <td><code class="language-plaintext highlighter-rouge">10.10.41.100</code> 등</td>
+      <td>클러스터마다 하나</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="5-트래픽-흐름">5. 트래픽 흐름</h2>
+
+<p>구역과 주소를 정한 뒤, 요청 종류별로 어느 구역을 지나는지 정리했습니다.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>서비스: 인터넷 -&gt; 강의실 라우터 -&gt; astra (DNAT)
+        -&gt; 방화벽 VIP 10.10.10.254 -&gt; (SNAT) 중앙 nginx VIP 10.10.20.100
+        -&gt; 도메인으로 CDN, OTA nginx 쌍 -&gt; Main 클러스터 (응답 없으면 Sub)
+AWS:    클러스터 -&gt; S3 (펌웨어 Origin), RDS (DB)
+관리:   운영자 -&gt; Tailscale (astra subnet router) -&gt; 방화벽 -&gt; 각 구역
+관제:   운영자 -&gt; Tailscale -&gt; 중앙 nginx 내부 VIP 10.10.20.101 -&gt; log, metric, secure 화면
+나감:   각 구역 -&gt; 방화벽 (.254) -&gt; astra NAT -&gt; 와이파이
+수집:   각 서버 -&gt; 방화벽 -&gt; Observability (nginx 미경유)
+부하:   io -&gt; 방화벽 VIP 10.10.10.254 -&gt; 이후는 서비스와 같음
+</code></pre></div></div>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">DNAT</code> : astra가 와이파이로 들어온 요청의 목적지를 방화벽 VIP로 바꿔 넘김</li>
+  <li><code class="language-plaintext highlighter-rouge">SNAT</code> : 방화벽이 넘기는 요청의 출발지를 자기 주소로 바꿔, 응답이 다시 방화벽을 거쳐 돌아오게 함</li>
+  <li><code class="language-plaintext highlighter-rouge">upstream backup</code> : nginx가 Main 클러스터가 응답하지 않을 때만 Sub 클러스터로 보내는 설정</li>
+</ul>
+
+<p>io를 바깥 구역에 두고 실제 사용자와 같은 방화벽 VIP로 들어오게 한 것은, 부하 시험이 방화벽과 nginx 쌍까지 포함한 실제 서비스 경로 전체를 지나도록 하기 위해서입니다.</p>
+
+<h2 id="6-vault-위치">6. Vault 위치</h2>
+
+<p>Vault는 기존처럼 astra 호스트에 둘지, astra 위의 VM으로 옮길지를 두고 두 번 결정을 바꿨습니다. 11/16에는 작업량을 줄이려고 호스트에 두기로 했다가, 11/17에 VM으로 옮기기로 다시 정했습니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>기준</th>
+      <th>호스트 (기존)</th>
+      <th>VM (<code class="language-plaintext highlighter-rouge">vault</code>, <code class="language-plaintext highlighter-rouge">10.10.0.1</code>)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>역할 분리</td>
+      <td>astra 호스트가 하이퍼바이저, NAT, Tailscale, Vault를 모두 맡음</td>
+      <td>호스트는 하이퍼바이저와 출입만, Vault는 자기 VM 안에서만 열림</td>
+    </tr>
+    <tr>
+      <td>방화벽</td>
+      <td>호스트 iptables의 Vault 규칙이 Tailscale, libvirt, Docker 규칙과 섞임</td>
+      <td>VM 안에는 Vault 규칙만, 구역 경계는 방화벽 쌍이 맡음</td>
+    </tr>
+    <tr>
+      <td>백업과 이전</td>
+      <td>Raft 스냅샷</td>
+      <td>스냅샷과 VM 디스크 복사. 다른 호스트로 옮기기 쉬움</td>
+    </tr>
+    <tr>
+      <td>의존성</td>
+      <td>호스트가 뜨면 바로 뜸</td>
+      <td>libvirt와 VM이 먼저 떠야 함</td>
+    </tr>
+    <tr>
+      <td>이번 작업량</td>
+      <td>주소만 바꿈 (서버 인증서 재발급, unseal)</td>
+      <td>새 VM에 설치, 스냅샷 복원, unseal</td>
+    </tr>
+  </tbody>
+</table>
+
+<blockquote>
+  <p><strong>Vault를 VM으로 옮기기로 한 이유</strong></p>
+
+  <p>주소가 바뀌면 서버 인증서를 다시 발급해야 하고, 그 과정에서 Vault가 재시작되어 어차피 unseal을 한 번 해야 합니다. 스냅샷 복원은 기존 unseal 키를 그대로 쓰기 때문에, VM으로 옮기려면 이번에 같이 하는 것이 가장 비용이 적고, 호스트가 뚫렸을 때 Vault까지 함께 노출되는 구조도 이때 정리할 수 있다고 판단했습니다.</p>
+</blockquote>
+
+<p>VM으로 옮기면서 관리 구역의 첫 VM이 되어 주소는 <code class="language-plaintext highlighter-rouge">10.10.0.1</code>로 정했고, 클러스터의 External Secrets Operator는 방화벽을 지나 Vault에 접근하게 됩니다.</p>
+
+<h2 id="7-vm-자원">7. VM 자원</h2>
+
+<p>새 구성의 VM은 모두 24대이고, 자원은 계산으로 잡은 추천안입니다. mercury와 vesper는 아직 사양을 확인하지 못해 sol과 같은 32GB 노트북으로 가정했습니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>호스트</th>
+      <th>VM</th>
+      <th>vCPU</th>
+      <th>메모리</th>
+      <th>디스크</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>astra (12스레드, 62GiB)</td>
+      <td><code class="language-plaintext highlighter-rouge">fw</code> 2대, <code class="language-plaintext highlighter-rouge">rp</code> 6대, <code class="language-plaintext highlighter-rouge">secure</code>, <code class="language-plaintext highlighter-rouge">vault</code> 10대</td>
+      <td>17</td>
+      <td>26GB</td>
+      <td>180GB</td>
+    </tr>
+    <tr>
+      <td>클러스터 노트북 4대, 각각</td>
+      <td>cp 1대, w 2대</td>
+      <td>10</td>
+      <td>26GB</td>
+      <td>150GB</td>
+    </tr>
+    <tr>
+      <td>luna (12스레드, 32GB)</td>
+      <td><code class="language-plaintext highlighter-rouge">log</code>, <code class="language-plaintext highlighter-rouge">metric</code></td>
+      <td>8</td>
+      <td>24GB</td>
+      <td>150GB</td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li>
+    <p>작은 VM(<code class="language-plaintext highlighter-rouge">fw</code>, <code class="language-plaintext highlighter-rouge">rp</code>)은 디스크와 이미지 크기를 줄이기 위해 Ubuntu minimal 클라우드 이미지를 쓰도록 했습니다. 커널은 같은 generic이라 nftables, keepalived, k3s에는 차이가 없습니다.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">log</code>는 Elasticsearch heap을 메모리의 절반(7GB)으로 둡니다.</p>
+  </li>
+</ul>
+
+<p>astra는 vCPU 합계가 실제 스레드의 1.4배라서, 부하 시험 때 VM끼리 CPU를 다투게 됩니다. 메모리보다 CPU가 먼저 차는 구조라 아쉬움이 있지만, 장비를 늘릴 수 없는 상황이라 시험 결과를 astra CPU 사용률과 함께 보는 것으로 정했습니다.</p>
+
+<h2 id="8-남은-작업">8. 남은 작업</h2>
+
+<p>이번 설계는 주소와 구역, 역할까지만 정한 단계이고, 실제 적용은 <code class="language-plaintext highlighter-rouge">orbit-infrastructure</code>의 Ansible 코드를 새 구조에 맞게 고치는 작업이 먼저 필요합니다. 기존 role은 내부망 하나와 astra 단일 게이트웨이, 클러스터 하나를 전제로 만들어져 있어서, 인벤토리와 <code class="language-plaintext highlighter-rouge">network</code>, <code class="language-plaintext highlighter-rouge">libvirt</code>, <code class="language-plaintext highlighter-rouge">k3s</code> role은 구조를 바꾸고 방화벽 role은 새로 만들어야 합니다.</p>
+
+<p>적용하기 전에 아직 정하지 못한 것은 다음과 같습니다.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>항목</th>
+      <th>내용</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>방화벽 소프트웨어</td>
+      <td>Ubuntu와 nftables, keepalived, conntrackd를 기준으로 적었지만 확정하지 않음</td>
+    </tr>
+    <tr>
+      <td>방화벽 규칙</td>
+      <td>구역 사이에 무엇을 허용하고 막을지</td>
+    </tr>
+    <tr>
+      <td>클러스터 입구 VIP</td>
+      <td>MetalLB, kube-vip, 노드 주소 직접 중 선택</td>
+    </tr>
+    <tr>
+      <td>VM 사양</td>
+      <td>한 대씩 띄워 유휴 사용량을 재 보고 조정, mercury와 vesper 사양 확인</td>
+    </tr>
+    <tr>
+      <td>외부 진입</td>
+      <td>라우터가 astra로 넘기는 포트와 Cloudflare Origin Rules</td>
+    </tr>
+    <tr>
+      <td>AWS 연결</td>
+      <td>AWS를 프라이빗 클라우드의 확장으로 보고 Site-to-Site VPN을 검토 중. 강의실에서 VPN에 필요한 UDP가 나가는지 먼저 확인</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>적용은 한 번에 옮기지 않고 단계별로 진행할 계획입니다. 먼저 인벤토리와 <code class="language-plaintext highlighter-rouge">network</code>, <code class="language-plaintext highlighter-rouge">libvirt</code> role을 고쳐 미리보기로 확인하고, 이후 astra 바깥 다리와 방화벽 쌍, Vault VM 이전, nginx 쌍, 관측 VM, 노트북의 클러스터 VM 순서로 옮기려고 합니다. Vault 이전은 끊기면 SSH 인증서 발급이 멈추기 때문에, unseal 키 보관자 2명이 함께 있을 때 진행할 예정입니다.</p>]]></content><author><name></name></author><category term="Project" /><category term="Orbit" /><category term="Network" /><summary type="html"><![CDATA[내부망 하나에 astra가 모든 역할을 맡던 구성을, 방화벽 쌍과 nginx 쌍, Main과 Sub 클러스터를 기준으로 역할별 구역으로 나누고, 이름과 주소 끝자리만 보고 위치와 용도를 알 수 있도록 주소 체계를 다시 설계한 과정]]></summary></entry><entry><title type="html">모니터링 화면을 내부 전용 서비스 이름으로 접속하기 위해 nginx 리버스 프록시와 Let’s Encrypt 와일드카드 인증서 구성하기</title><link href="https://hyn128.site/project-9-orbit-internal-reverse-proxy-letsencrypt/" rel="alternate" type="text/html" title="모니터링 화면을 내부 전용 서비스 이름으로 접속하기 위해 nginx 리버스 프록시와 Let’s Encrypt 와일드카드 인증서 구성하기" /><published>2026-11-10T00:00:00+09:00</published><updated>2026-11-10T00:00:00+09:00</updated><id>https://hyn128.site/project-9-orbit-internal-reverse-proxy-letsencrypt</id><content type="html" xml:base="https://hyn128.site/project-9-orbit-internal-reverse-proxy-letsencrypt/"><![CDATA[<blockquote>
   <h3 id="들어가며">들어가며</h3>
 
   <p><a href="https://hyn128.site/project-7-orbit-tailscale-subnet-router/">지난 글</a>에서 astra를 Tailscale subnet router로 바꿔 팀원이 내부망 주소와 이름으로 노드와 VM에 SSH로 접속하게 했습니다. 그 뒤 팀원들이 모니터링 VM에 Wazuh와 EFK를 올리면서 웹 화면이 생겼는데, 화면마다 주소와 포트가 달랐고 Tailscale 정책에는 SSH와 Vault 포트만 열려 있어 팀원 기기에서는 화면이 열리지 않았습니다. 이번에는 astra에 내부 전용 nginx 리버스 프록시를 두어 팀원이 <code class="language-plaintext highlighter-rouge">kibana.orbit-labs.space</code> 같은 서비스 이름 하나로 화면에 접속하게 하고, 자체 서명 인증서 때문에 뜨던 브라우저 경고를 Let’s Encrypt 와일드카드 인증서로 없앤 과정을 정리했습니다. Wazuh와 EFK는 다른 팀원이 구축했으며, 이 글에서 두 스택을 다루는 부분은 직접 구축한 기록이 아니라 구축된 내용을 이해하기 위해 작성한 내용입니다.</p>
@@ -4701,1294 +5314,4 @@ ip <span class="nt">-br</span> a
   </tbody>
 </table>
 
-<p>설치가 끊기면 <code class="language-plaintext highlighter-rouge">wpasupplicant</code>나 <code class="language-plaintext highlighter-rouge">openssh-server</code>처럼 당연히 있을 것 같은 패키지도 빠질 수 있다는 것을 알았기 때문에, 인터넷이 없을 때를 대비해 amd64용 <code class="language-plaintext highlighter-rouge">wpasupplicant</code>와 <code class="language-plaintext highlighter-rouge">libpcsclite1</code> deb를 설치 USB에 같이 넣어 두기로 했습니다. 다음 노트북을 설치할 때는 같은 상황이 와도 바로 넘어갈 수 있을 것 같습니다.</p>]]></content><author><name></name></author><category term="TroubleShooting" /><category term="Ubuntu" /><category term="Linux" /><summary type="html"><![CDATA[갤럭시북에 Ubuntu 24.04 Server를 설치하다 설치기가 중간에 멈춘 뒤, 다시 설치하지 않고 설치 USB의 셸에서 디스크로 들어가 계정과 호스트 이름, 네트워크를 채우고, 빠진 와이파이 패키지를 USB로 옮겨 설치해 살린 기록]]></summary></entry><entry><title type="html">Spring Boot Micrometer 계측과 Prometheus ServiceMonitor 연동</title><link href="https://hyn128.site/cloud-native-67-spring-boot-micrometer-prometheus-servicemonitor/" rel="alternate" type="text/html" title="Spring Boot Micrometer 계측과 Prometheus ServiceMonitor 연동" /><published>2026-10-13T00:00:00+09:00</published><updated>2026-10-13T00:00:00+09:00</updated><id>https://hyn128.site/cloud-native-67-spring-boot-micrometer-prometheus-servicemonitor</id><content type="html" xml:base="https://hyn128.site/cloud-native-67-spring-boot-micrometer-prometheus-servicemonitor/"><![CDATA[<h2 id="요약">요약</h2>
-
-<hr />
-
-<blockquote>
-  <p>Spring Boot Application은 Micrometer로 Metric을 기록하고 Actuator의 <code class="language-plaintext highlighter-rouge">/actuator/prometheus</code>에서 수집 가능한 형태로 공개합니다. Kubernetes에서는 ServiceMonitor가 Service Label과 Port 이름으로 수집 대상을 지정합니다. Prometheus가 각 Application Pod를 주기적으로 Scrape하면 Grafana에서 요청 횟수와 처리 시간을 확인할 수 있습니다.</p>
-</blockquote>
-
-<h2 id="1-actuator와-micrometer">1. Actuator와 Micrometer</h2>
-
-<hr />
-
-<table>
-  <thead>
-    <tr>
-      <th>구성 요소</th>
-      <th>역할</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Spring Boot Actuator</td>
-      <td>Health와 Metric 등 Application 내부 상태를 Endpoint로 공개합니다.</td>
-    </tr>
-    <tr>
-      <td>Micrometer</td>
-      <td>Monitoring Backend에 독립적인 Metric 계측 API를 제공합니다.</td>
-    </tr>
-    <tr>
-      <td>MeterRegistry</td>
-      <td>Counter, Gauge, Timer 등 Meter를 등록하고 관리합니다.</td>
-    </tr>
-    <tr>
-      <td>Prometheus Registry</td>
-      <td>Micrometer Metric을 Prometheus가 수집할 수 있는 형식으로 변환합니다.</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Actuator Endpoint를 노출하는 설정과 Prometheus Registry 의존성이 모두 필요합니다. 응답은 Content Negotiation에 따라 Prometheus Text 또는 OpenMetrics 형식이 될 수 있으므로 항상 OpenMetrics만 반환한다고 가정하지 않습니다.</p>
-
-<h2 id="2-meter-종류와-tag-설계">2. Meter 종류와 Tag 설계</h2>
-
-<hr />
-
-<table>
-  <thead>
-    <tr>
-      <th>Meter·통계</th>
-      <th>용도</th>
-      <th>예시</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Counter</td>
-      <td>발생 횟수를 누적</td>
-      <td>주문 완료, Error 발생, 방문 횟수</td>
-    </tr>
-    <tr>
-      <td>Gauge</td>
-      <td>현재 값을 관찰</td>
-      <td>활성 Connection, Cache 크기, Queue 길이</td>
-    </tr>
-    <tr>
-      <td>Timer</td>
-      <td>처리 횟수와 소요 시간을 기록</td>
-      <td>HTTP 응답 시간, Database Query 시간</td>
-    </tr>
-    <tr>
-      <td>DistributionSummary</td>
-      <td>시간 이외의 값의 분포 기록</td>
-      <td>결제 금액, Payload 크기</td>
-    </tr>
-    <tr>
-      <td>Histogram</td>
-      <td>관측값을 Bucket 경계별로 집계</td>
-      <td>100ms·200ms 이내 요청 수</td>
-    </tr>
-    <tr>
-      <td>Percentile</td>
-      <td>관측값 분포의 특정 백분위</td>
-      <td>p95·p99 응답 시간</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Counter는 실행 중 증가하지만 Process가 재시작되면 초기화될 수 있습니다. Timer도 처리 횟수를 기록하므로 동일 작업의 횟수만 필요하다면 별도 Counter가 항상 필요한 것은 아닙니다.</p>
-
-<p>다음은 주입받은 <code class="language-plaintext highlighter-rouge">registry</code>와 Application이 유지하는 <code class="language-plaintext highlighter-rouge">cacheMap</code>을 사용하는 개별 계측 예시입니다. 각 Class는 <code class="language-plaintext highlighter-rouge">io.micrometer.core.instrument</code>에서 가져옵니다.</p>
-
-<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">Counter</span><span class="o">.</span><span class="na">builder</span><span class="o">(</span><span class="s">"order.success.total"</span><span class="o">)</span>
-    <span class="o">.</span><span class="na">tag</span><span class="o">(</span><span class="s">"shop"</span><span class="o">,</span> <span class="s">"branch-a"</span><span class="o">)</span>
-    <span class="o">.</span><span class="na">register</span><span class="o">(</span><span class="n">registry</span><span class="o">)</span>
-    <span class="o">.</span><span class="na">increment</span><span class="o">();</span>
-
-<span class="nc">Gauge</span><span class="o">.</span><span class="na">builder</span><span class="o">(</span><span class="s">"cache.size"</span><span class="o">,</span> <span class="n">cacheMap</span><span class="o">,</span> <span class="nl">Map:</span><span class="o">:</span><span class="n">size</span><span class="o">)</span>
-    <span class="o">.</span><span class="na">register</span><span class="o">(</span><span class="n">registry</span><span class="o">);</span>
-
-<span class="nc">Timer</span><span class="o">.</span><span class="na">Sample</span> <span class="n">sample</span> <span class="o">=</span> <span class="nc">Timer</span><span class="o">.</span><span class="na">start</span><span class="o">(</span><span class="n">registry</span><span class="o">);</span>
-<span class="c1">// 측정할 작업을 수행합니다.</span>
-<span class="n">sample</span><span class="o">.</span><span class="na">stop</span><span class="o">(</span><span class="n">registry</span><span class="o">.</span><span class="na">timer</span><span class="o">(</span><span class="s">"api.latency"</span><span class="o">));</span>
-
-<span class="nc">DistributionSummary</span><span class="o">.</span><span class="na">builder</span><span class="o">(</span><span class="s">"order.amount"</span><span class="o">)</span>
-    <span class="o">.</span><span class="na">register</span><span class="o">(</span><span class="n">registry</span><span class="o">)</span>
-    <span class="o">.</span><span class="na">record</span><span class="o">(</span><span class="mi">55000</span><span class="o">);</span>
-</code></pre></div></div>
-
-<p>Gauge는 관찰 대상 객체의 현재 값을 읽습니다. <code class="language-plaintext highlighter-rouge">cacheMap</code>은 지역 변수로 생성하고 버리는 객체가 아니라 Application이 참조를 유지하는 실제 Cache여야 합니다.</p>
-
-<p>p95가 200ms라면 관측 요청의 약 95%가 200ms 이하라는 의미입니다. Timer 생성만으로 p95·p99나 Histogram Bucket이 자동 노출되지는 않습니다. Histogram 또는 Client-side Percentile 발행 설정이 필요하며 여러 Pod의 Percentile 값을 단순 평균해 전체 Percentile로 사용할 수는 없습니다.</p>
-
-<h3 id="cardinality-관리">Cardinality 관리</h3>
-
-<blockquote>
-  <p><strong>Cardinality</strong>는 Metric 이름과 Label 값 조합으로 생성되는 시계열의 수입니다.</p>
-</blockquote>
-
-<p>사용자 ID, 주문 번호처럼 계속 늘어나는 값을 Tag로 지정하면 시계열 수가 급증합니다. <code class="language-plaintext highlighter-rouge">status=success|fail</code>, <code class="language-plaintext highlighter-rouge">method=card|transfer</code>처럼 값의 종류가 제한된 Tag를 사용합니다. 비밀번호, Token과 개인정보를 Tag에 넣지 않습니다.</p>
-
-<h2 id="3-실행-환경과-project-준비">3. 실행 환경과 Project 준비</h2>
-
-<hr />
-
-<table>
-  <thead>
-    <tr>
-      <th>표기</th>
-      <th>실행 위치</th>
-      <th>작업</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>[DEV]</td>
-      <td>JDK·Gradle Wrapper가 있는 개발 Host</td>
-      <td>Spring Boot 작성과 Local 검증</td>
-    </tr>
-    <tr>
-      <td>[BUILD]</td>
-      <td>Docker를 사용할 Build Host</td>
-      <td>Image Build·Push</td>
-    </tr>
-    <tr>
-      <td>[ADMIN]</td>
-      <td>Cluster 접근 권한이 있는 kubectl 관리 Host</td>
-      <td>배포, ServiceMonitor 적용, 상태 확인</td>
-    </tr>
-    <tr>
-      <td>[BROWSER]</td>
-      <td>Port Forwarding을 실행한 Host의 Browser</td>
-      <td>Prometheus와 Grafana 확인</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>예제는 Java 17과 호환되는 Spring Boot 3.x Project, Gradle Groovy DSL을 기준으로 합니다. Project의 Spring Boot Plugin과 Gradle Wrapper는 서로 호환되는 Version을 사용합니다. 기존 Project가 다른 Java Version을 사용하면 Docker Build·Runtime Image도 함께 맞춥니다.</p>
-
-<p>Spring Initializr에서 Spring Web을 포함해 Project를 생성합니다. Lombok은 선택할 수 있지만 아래 코드는 생성자를 직접 작성하므로 필수 의존성이 아닙니다.</p>
-
-<p><code class="language-plaintext highlighter-rouge">build.gradle</code>의 기존 <code class="language-plaintext highlighter-rouge">dependencies</code>에 다음 항목을 반영합니다. 이미 존재하는 Spring Web은 중복 추가하지 않습니다. Micrometer Version은 Spring Boot 의존성 관리에 맡깁니다.</p>
-
-<div class="language-groovy highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">dependencies</span> <span class="o">{</span>
-    <span class="n">implementation</span> <span class="s1">'org.springframework.boot:spring-boot-starter-web'</span>
-    <span class="n">implementation</span> <span class="s1">'org.springframework.boot:spring-boot-starter-actuator'</span>
-    <span class="n">implementation</span> <span class="s1">'io.micrometer:micrometer-registry-prometheus'</span>
-<span class="o">}</span>
-
-<span class="n">tasks</span><span class="o">.</span><span class="na">named</span><span class="o">(</span><span class="s1">'bootJar'</span><span class="o">)</span> <span class="o">{</span>
-    <span class="n">archiveFileName</span> <span class="o">=</span> <span class="s1">'app.jar'</span>
-<span class="o">}</span>
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">bootJar</code>의 출력 이름을 고정해 Dockerfile이 실행 가능한 JAR 하나만 복사하도록 합니다.</p>
-
-<h2 id="4-actuator-endpoint-설정">4. Actuator Endpoint 설정</h2>
-
-<hr />
-
-<p><code class="language-plaintext highlighter-rouge">src/main/resources/application.yml</code>에 작성합니다.</p>
-
-<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">server</span><span class="pi">:</span>
-  <span class="na">port</span><span class="pi">:</span> <span class="m">8080</span>
-
-<span class="na">spring</span><span class="pi">:</span>
-  <span class="na">application</span><span class="pi">:</span>
-    <span class="na">name</span><span class="pi">:</span> <span class="s">prometheus-spring</span>
-
-<span class="na">management</span><span class="pi">:</span>
-  <span class="na">endpoints</span><span class="pi">:</span>
-    <span class="na">web</span><span class="pi">:</span>
-      <span class="na">exposure</span><span class="pi">:</span>
-        <span class="na">include</span><span class="pi">:</span> <span class="s">health, info, prometheus</span>
-  <span class="na">metrics</span><span class="pi">:</span>
-    <span class="na">tags</span><span class="pi">:</span>
-      <span class="na">application</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-</code></pre></div></div>
-
-<table>
-  <thead>
-    <tr>
-      <th>설정</th>
-      <th>의미</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">health</code></td>
-      <td>Application Health Endpoint 노출</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">info</code></td>
-      <td>설정된 Application 정보 노출</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">prometheus</code></td>
-      <td><code class="language-plaintext highlighter-rouge">/actuator/prometheus</code> 노출</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">management.metrics.tags.application</code></td>
-      <td>Metric에 공통 Application Label 추가</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Endpoint 노출은 인증 설정과 별개입니다. Spring Security가 적용된 Project에서는 Prometheus 요청에 대한 접근 정책도 확인해야 합니다. Metric Endpoint에는 JVM·Application 내부 정보가 포함되므로 실습에서는 ClusterIP와 Local Port Forwarding으로 접근합니다.</p>
-
-<h2 id="5-custom-metric-controller-작성">5. Custom Metric Controller 작성</h2>
-
-<hr />
-
-<p>Application의 Component Scan 범위 안에 <code class="language-plaintext highlighter-rouge">SampleController.java</code>를 작성합니다. 예제 Package는 <code class="language-plaintext highlighter-rouge">com.example.metrics</code>이며 Main Application Class도 이 Package 또는 상위 Package에 배치합니다.</p>
-
-<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">package</span> <span class="nn">com.example.metrics</span><span class="o">;</span>
-
-<span class="kn">import</span> <span class="nn">io.micrometer.core.instrument.Counter</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">io.micrometer.core.instrument.MeterRegistry</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">io.micrometer.core.instrument.Timer</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.concurrent.ThreadLocalRandom</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.springframework.http.HttpStatus</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.springframework.web.bind.annotation.GetMapping</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.springframework.web.bind.annotation.RequestParam</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.springframework.web.bind.annotation.RestController</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.springframework.web.server.ResponseStatusException</span><span class="o">;</span>
-
-<span class="nd">@RestController</span>
-<span class="kd">public</span> <span class="kd">class</span> <span class="nc">SampleController</span> <span class="o">{</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">Counter</span> <span class="n">customVisitCounter</span><span class="o">;</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">Timer</span> <span class="n">customProcessTimer</span><span class="o">;</span>
-
-    <span class="kd">public</span> <span class="nf">SampleController</span><span class="o">(</span><span class="nc">MeterRegistry</span> <span class="n">registry</span><span class="o">)</span> <span class="o">{</span>
-        <span class="k">this</span><span class="o">.</span><span class="na">customVisitCounter</span> <span class="o">=</span> <span class="nc">Counter</span><span class="o">.</span><span class="na">builder</span><span class="o">(</span><span class="s">"app.visitations.total"</span><span class="o">)</span>
-            <span class="o">.</span><span class="na">description</span><span class="o">(</span><span class="s">"Total visits to the sample endpoints"</span><span class="o">)</span>
-            <span class="o">.</span><span class="na">tag</span><span class="o">(</span><span class="s">"region"</span><span class="o">,</span> <span class="s">"region-a"</span><span class="o">)</span>
-            <span class="o">.</span><span class="na">register</span><span class="o">(</span><span class="n">registry</span><span class="o">);</span>
-        <span class="k">this</span><span class="o">.</span><span class="na">customProcessTimer</span> <span class="o">=</span> <span class="nc">Timer</span><span class="o">.</span><span class="na">builder</span><span class="o">(</span><span class="s">"app.process.latency"</span><span class="o">)</span>
-            <span class="o">.</span><span class="na">description</span><span class="o">(</span><span class="s">"Time taken to process sample business logic"</span><span class="o">)</span>
-            <span class="o">.</span><span class="na">register</span><span class="o">(</span><span class="n">registry</span><span class="o">);</span>
-    <span class="o">}</span>
-
-    <span class="nd">@GetMapping</span><span class="o">(</span><span class="s">"/hello"</span><span class="o">)</span>
-    <span class="kd">public</span> <span class="nc">String</span> <span class="nf">hello</span><span class="o">()</span> <span class="o">{</span>
-        <span class="n">customVisitCounter</span><span class="o">.</span><span class="na">increment</span><span class="o">();</span>
-        <span class="k">return</span> <span class="s">"Hello Micrometer &amp; Kubernetes"</span><span class="o">;</span>
-    <span class="o">}</span>
-
-    <span class="nd">@GetMapping</span><span class="o">(</span><span class="s">"/process"</span><span class="o">)</span>
-    <span class="kd">public</span> <span class="nc">String</span> <span class="nf">processWork</span><span class="o">(</span>
-            <span class="nd">@RequestParam</span><span class="o">(</span><span class="n">name</span> <span class="o">=</span> <span class="s">"millis"</span><span class="o">,</span> <span class="n">defaultValue</span> <span class="o">=</span> <span class="s">"100"</span><span class="o">)</span> <span class="kt">int</span> <span class="n">millis</span><span class="o">)</span> <span class="o">{</span>
-        <span class="k">if</span> <span class="o">(</span><span class="n">millis</span> <span class="o">&lt;</span> <span class="mi">0</span> <span class="o">||</span> <span class="n">millis</span> <span class="o">&gt;</span> <span class="mi">5000</span><span class="o">)</span> <span class="o">{</span>
-            <span class="k">throw</span> <span class="k">new</span> <span class="nf">ResponseStatusException</span><span class="o">(</span>
-                <span class="nc">HttpStatus</span><span class="o">.</span><span class="na">BAD_REQUEST</span><span class="o">,</span> <span class="s">"millis must be between 0 and 5000"</span><span class="o">);</span>
-        <span class="o">}</span>
-        <span class="n">customVisitCounter</span><span class="o">.</span><span class="na">increment</span><span class="o">();</span>
-        <span class="k">return</span> <span class="n">customProcessTimer</span><span class="o">.</span><span class="na">record</span><span class="o">(()</span> <span class="o">-&gt;</span> <span class="o">{</span>
-            <span class="k">try</span> <span class="o">{</span>
-                <span class="kt">int</span> <span class="n">sleepTime</span> <span class="o">=</span> <span class="n">millis</span> <span class="o">+</span> <span class="nc">ThreadLocalRandom</span><span class="o">.</span><span class="na">current</span><span class="o">().</span><span class="na">nextInt</span><span class="o">(</span><span class="mi">50</span><span class="o">);</span>
-                <span class="nc">Thread</span><span class="o">.</span><span class="na">sleep</span><span class="o">(</span><span class="n">sleepTime</span><span class="o">);</span>
-            <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">InterruptedException</span> <span class="n">exception</span><span class="o">)</span> <span class="o">{</span>
-                <span class="nc">Thread</span><span class="o">.</span><span class="na">currentThread</span><span class="o">().</span><span class="na">interrupt</span><span class="o">();</span>
-                <span class="k">throw</span> <span class="k">new</span> <span class="nf">ResponseStatusException</span><span class="o">(</span>
-                    <span class="nc">HttpStatus</span><span class="o">.</span><span class="na">SERVICE_UNAVAILABLE</span><span class="o">,</span> <span class="s">"Processing interrupted"</span><span class="o">,</span> <span class="n">exception</span><span class="o">);</span>
-            <span class="o">}</span>
-            <span class="k">return</span> <span class="s">"Processed work in simulated time"</span><span class="o">;</span>
-        <span class="o">});</span>
-    <span class="o">}</span>
-<span class="o">}</span>
-</code></pre></div></div>
-
-<p>Spring이 자동 구성한 MeterRegistry를 생성자에서 주입받아 Meter를 한 번 등록합니다. 요청마다 새 Registry를 생성하지 않습니다.</p>
-
-<p><code class="language-plaintext highlighter-rouge">/hello</code>와 유효한 <code class="language-plaintext highlighter-rouge">/process</code> 요청 모두 방문 Counter를 증가시킵니다. <code class="language-plaintext highlighter-rouge">/process</code>만 Timer로 처리 시간을 측정하며, 이 Counter는 성공 건수만을 의미하지 않습니다. <code class="language-plaintext highlighter-rouge">millis</code> 범위 검사는 음수 Sleep과 과도한 대기를 막습니다. Sleep은 지연을 재현하는 실습 코드입니다.</p>
-
-<h2 id="6-local-실행과-metric-확인">6. Local 실행과 Metric 확인</h2>
-
-<hr />
-
-<p>Project Root에서 Application을 실행합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [DEV: Terminal 1]</span>
-<span class="nb">chmod</span> +x gradlew
-./gradlew bootRun
-</code></pre></div></div>
-
-<p>다른 Terminal에서 요청과 Actuator 응답을 확인합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [DEV: Terminal 2]</span>
-curl <span class="nt">--fail</span> http://127.0.0.1:8080/hello
-curl <span class="nt">--fail</span> <span class="s1">'http://127.0.0.1:8080/process?millis=100'</span>
-curl <span class="nt">--fail</span> http://127.0.0.1:8080/actuator/health
-curl <span class="nt">--fail</span> http://127.0.0.1:8080/actuator/prometheus
-</code></pre></div></div>
-
-<p>응답에서 다음 이름을 찾습니다. Micrometer의 점 구분 이름은 Prometheus 형식으로 변환되며 Timer의 단위는 초입니다.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Application Meter</th>
-      <th>Prometheus에서 확인할 Metric</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">app.visitations.total</code></td>
-      <td><code class="language-plaintext highlighter-rouge">app_visitations_total</code></td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">app.process.latency</code></td>
-      <td><code class="language-plaintext highlighter-rouge">app_process_latency_seconds_count</code>, <code class="language-plaintext highlighter-rouge">app_process_latency_seconds_sum</code></td>
-    </tr>
-  </tbody>
-</table>
-
-<p><code class="language-plaintext highlighter-rouge">application="spring-boot-metrics-app"</code>과 Counter의 <code class="language-plaintext highlighter-rouge">region="region-a"</code> Label도 확인합니다. 실제 노출 이름은 사용하는 Registry Version의 Endpoint 응답을 기준으로 확인합니다.</p>
-
-<p><code class="language-plaintext highlighter-rouge">/hello</code>만 호출하면 방문 횟수만 증가합니다. <code class="language-plaintext highlighter-rouge">/process</code>를 호출하면 방문 횟수와 Timer Count·Sum이 함께 증가합니다. 잘못된 <code class="language-plaintext highlighter-rouge">millis</code>는 HTTP 400을 반환해야 합니다.</p>
-
-<h2 id="7-image-build와-registry-push">7. Image Build와 Registry Push</h2>
-
-<hr />
-
-<p>Project Root에 <code class="language-plaintext highlighter-rouge">Dockerfile</code>을 작성합니다.</p>
-
-<div class="language-dockerfile highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">FROM</span><span class="w"> </span><span class="s">eclipse-temurin:17-jdk-alpine</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="s">build</span>
-<span class="k">WORKDIR</span><span class="s"> /app</span>
-<span class="k">COPY</span><span class="s"> gradlew .</span>
-<span class="k">COPY</span><span class="s"> gradle gradle</span>
-<span class="k">COPY</span><span class="s"> build.gradle settings.gradle ./</span>
-<span class="k">COPY</span><span class="s"> src src</span>
-<span class="k">RUN </span><span class="nb">chmod</span> +x gradlew <span class="o">&amp;&amp;</span> ./gradlew <span class="nt">--no-daemon</span> bootJar <span class="nt">-x</span> <span class="nb">test</span>
-
-<span class="k">FROM</span><span class="s"> eclipse-temurin:17-jre-alpine</span>
-<span class="k">WORKDIR</span><span class="s"> /app</span>
-<span class="k">COPY</span><span class="s"> --from=build /app/build/libs/app.jar app.jar</span>
-<span class="k">EXPOSE</span><span class="s"> 8080</span>
-<span class="k">ENTRYPOINT</span><span class="s"> ["java", "-jar", "app.jar"]</span>
-</code></pre></div></div>
-
-<p>Build Stage는 JDK로 JAR를 생성하고 Runtime Stage는 JRE로 실행합니다. <code class="language-plaintext highlighter-rouge">-x test</code>는 실습 Build에서 Test를 생략하는 Option이며 검증 성공을 뜻하지 않습니다. 운영 Pipeline에서는 별도 Test를 통과시켜야 합니다.</p>
-
-<p>Docker Hub에 <code class="language-plaintext highlighter-rouge">prometheus-springboot</code> Repository를 생성한 뒤 다음 변수의 Placeholder를 실제 값으로 바꿉니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [BUILD]</span>
-<span class="nv">METRICS_REGISTRY_USER</span><span class="o">=</span><span class="s2">"&lt;CONTAINER_REGISTRY_USERNAME&gt;"</span>
-<span class="nv">METRICS_IMAGE_TAG</span><span class="o">=</span><span class="s2">"&lt;TAG&gt;"</span>
-<span class="nv">METRICS_IMAGE</span><span class="o">=</span><span class="s2">"</span><span class="k">${</span><span class="nv">METRICS_REGISTRY_USER</span><span class="k">}</span><span class="s2">/prometheus-springboot:</span><span class="k">${</span><span class="nv">METRICS_IMAGE_TAG</span><span class="k">}</span><span class="s2">"</span>
-
-docker login
-docker build <span class="nt">-t</span> <span class="s2">"</span><span class="nv">$METRICS_IMAGE</span><span class="s2">"</span> <span class="nb">.</span>
-docker push <span class="s2">"</span><span class="nv">$METRICS_IMAGE</span><span class="s2">"</span>
-</code></pre></div></div>
-
-<p>Build Host와 Worker의 CPU Architecture가 다르면 Worker용 Image를 Build해야 합니다. Private Repository를 사용한다면 배포 Namespace에 <code class="language-plaintext highlighter-rouge">imagePullSecrets</code>를 별도로 구성합니다.</p>
-
-<h2 id="8-kubernetes-application-배포">8. Kubernetes Application 배포</h2>
-
-<hr />
-
-<p>이미 <code class="language-plaintext highlighter-rouge">monitoring</code> Namespace에 <code class="language-plaintext highlighter-rouge">prometheus-stack</code> Release가 설치돼 있다고 가정합니다. Application과 ServiceMonitor도 같은 Namespace를 사용해 수집 범위를 명확히 합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-helm list <span class="nt">-n</span> monitoring
-kubectl get crd servicemonitors.monitoring.coreos.com
-kubectl get prometheus <span class="nt">-n</span> monitoring
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">spring-boot-metrics.yaml</code>을 작성합니다. Image Placeholder는 Push한 Image와 동일하게 변경합니다.</p>
-
-<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">apiVersion</span><span class="pi">:</span> <span class="s">apps/v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Deployment</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">monitoring</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">replicas</span><span class="pi">:</span> <span class="m">2</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">matchLabels</span><span class="pi">:</span>
-      <span class="na">app</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-  <span class="na">template</span><span class="pi">:</span>
-    <span class="na">metadata</span><span class="pi">:</span>
-      <span class="na">labels</span><span class="pi">:</span>
-        <span class="na">app</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-    <span class="na">spec</span><span class="pi">:</span>
-      <span class="na">containers</span><span class="pi">:</span>
-        <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-          <span class="na">image</span><span class="pi">:</span> <span class="s2">"</span><span class="s">&lt;CONTAINER_REGISTRY_USERNAME&gt;/prometheus-springboot:&lt;TAG&gt;"</span>
-          <span class="na">ports</span><span class="pi">:</span>
-            <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">http</span>
-              <span class="na">containerPort</span><span class="pi">:</span> <span class="m">8080</span>
-          <span class="na">resources</span><span class="pi">:</span>
-            <span class="na">limits</span><span class="pi">:</span>
-              <span class="na">cpu</span><span class="pi">:</span> <span class="s2">"</span><span class="s">500m"</span>
-              <span class="na">memory</span><span class="pi">:</span> <span class="s2">"</span><span class="s">512Mi"</span>
-            <span class="na">requests</span><span class="pi">:</span>
-              <span class="na">cpu</span><span class="pi">:</span> <span class="s2">"</span><span class="s">200m"</span>
-              <span class="na">memory</span><span class="pi">:</span> <span class="s2">"</span><span class="s">256Mi"</span>
-<span class="nn">---</span>
-<span class="na">apiVersion</span><span class="pi">:</span> <span class="s">v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Service</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app-service</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">monitoring</span>
-  <span class="na">labels</span><span class="pi">:</span>
-    <span class="na">app</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">app</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-  <span class="na">ports</span><span class="pi">:</span>
-    <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">http</span>
-      <span class="na">protocol</span><span class="pi">:</span> <span class="s">TCP</span>
-      <span class="na">port</span><span class="pi">:</span> <span class="m">80</span>
-      <span class="na">targetPort</span><span class="pi">:</span> <span class="s">http</span>
-  <span class="na">type</span><span class="pi">:</span> <span class="s">ClusterIP</span>
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">requests</code>는 <code class="language-plaintext highlighter-rouge">resources</code> 안에 들어갑니다. Scheduler는 Request와 Node의 가용 Resource 등을 고려해 Pod를 배치하고, 선택된 Worker의 kubelet이 Container Runtime을 통해 Application을 실행합니다. Replica 2개가 반드시 서로 다른 Node에 배치되는 것은 아닙니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl apply <span class="nt">-f</span> spring-boot-metrics.yaml
-kubectl rollout status deployment/spring-boot-metrics-app <span class="nt">-n</span> monitoring
-kubectl get pods <span class="nt">-n</span> monitoring <span class="nt">-l</span> <span class="nv">app</span><span class="o">=</span>spring-boot-metrics-app <span class="nt">-o</span> wide
-kubectl get service spring-boot-metrics-app-service <span class="nt">-n</span> monitoring
-kubectl get endpointslices <span class="nt">-n</span> monitoring   <span class="nt">-l</span> kubernetes.io/service-name<span class="o">=</span>spring-boot-metrics-app-service
-</code></pre></div></div>
-
-<p>EndpointSlice에서 실행 중인 Pod 주소와 Port <code class="language-plaintext highlighter-rouge">8080</code>을 확인합니다.</p>
-
-<h3 id="annotation을-사용하는-구성">Annotation을 사용하는 구성</h3>
-
-<p>다음 Pod Annotation은 해당 값을 해석하는 Scrape 설정이 Prometheus에 있을 때 활용할 수 있습니다.</p>
-
-<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">annotations</span><span class="pi">:</span>
-  <span class="na">prometheus.io/scrape</span><span class="pi">:</span> <span class="s2">"</span><span class="s">true"</span>
-  <span class="na">prometheus.io/path</span><span class="pi">:</span> <span class="s2">"</span><span class="s">/actuator/prometheus"</span>
-  <span class="na">prometheus.io/port</span><span class="pi">:</span> <span class="s2">"</span><span class="s">8080"</span>
-</code></pre></div></div>
-
-<p>Annotation 자체는 Kubernetes나 Prometheus Operator가 수집을 보장하는 스위치가 아닙니다. 이번 배포는 ServiceMonitor로 수집하므로 이 Annotation을 추가할 필요가 없습니다. 두 방식이 모두 활성화되면 같은 Endpoint를 중복 수집할 수 있습니다.</p>
-
-<h2 id="9-servicemonitor로-수집-대상-지정">9. ServiceMonitor로 수집 대상 지정</h2>
-
-<hr />
-
-<p>ServiceMonitor는 Service의 Metadata Label을 선택하고 그 Service의 이름 있는 Port를 참조합니다. Service가 다시 Pod Label로 Endpoint를 연결합니다.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>연결 지점</th>
-      <th>일치해야 하는 값</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Prometheus → ServiceMonitor</td>
-      <td>Prometheus의 <code class="language-plaintext highlighter-rouge">serviceMonitorSelector</code>와 ServiceMonitor Metadata Label</td>
-    </tr>
-    <tr>
-      <td>ServiceMonitor → Service</td>
-      <td><code class="language-plaintext highlighter-rouge">spec.selector.matchLabels</code>와 Service Metadata Label</td>
-    </tr>
-    <tr>
-      <td>Service → Pod</td>
-      <td>Service의 <code class="language-plaintext highlighter-rouge">spec.selector</code>와 Pod Label</td>
-    </tr>
-    <tr>
-      <td>Scrape Port</td>
-      <td>ServiceMonitor의 <code class="language-plaintext highlighter-rouge">endpoints.port</code>와 Service의 <code class="language-plaintext highlighter-rouge">ports.name</code></td>
-    </tr>
-  </tbody>
-</table>
-
-<p>먼저 실제 Prometheus 설정을 확인합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl get prometheus <span class="nt">-n</span> monitoring <span class="nt">-o</span> yaml
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">spec.serviceMonitorSelector</code>가 <code class="language-plaintext highlighter-rouge">release: prometheus-stack</code>을 선택하는지, <code class="language-plaintext highlighter-rouge">serviceMonitorNamespaceSelector</code>가 <code class="language-plaintext highlighter-rouge">monitoring</code> Namespace를 포함하는지 확인합니다. Helm Release 이름만으로 Selector를 단정하지 않습니다. 설치 시 Values를 변경했다면 실제 Selector에 맞춰 아래 Label을 조정합니다.</p>
-
-<p><code class="language-plaintext highlighter-rouge">service-monitor.yml</code>을 작성합니다.</p>
-
-<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">apiVersion</span><span class="pi">:</span> <span class="s">monitoring.coreos.com/v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">ServiceMonitor</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">spring-boot-metrics-monitor</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">monitoring</span>
-  <span class="na">labels</span><span class="pi">:</span>
-    <span class="na">release</span><span class="pi">:</span> <span class="s">prometheus-stack</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">namespaceSelector</span><span class="pi">:</span>
-    <span class="na">matchNames</span><span class="pi">:</span>
-      <span class="pi">-</span> <span class="s">monitoring</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">matchLabels</span><span class="pi">:</span>
-      <span class="na">app</span><span class="pi">:</span> <span class="s">spring-boot-metrics-app</span>
-  <span class="na">endpoints</span><span class="pi">:</span>
-    <span class="pi">-</span> <span class="na">port</span><span class="pi">:</span> <span class="s">http</span>
-      <span class="na">path</span><span class="pi">:</span> <span class="s">/actuator/prometheus</span>
-      <span class="na">interval</span><span class="pi">:</span> <span class="s">15s</span>
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">port: http</code>는 숫자 <code class="language-plaintext highlighter-rouge">80</code>이나 Container Port <code class="language-plaintext highlighter-rouge">8080</code>이 아니라 Service Port 이름입니다. Operator는 API Server에 등록된 ServiceMonitor를 감지해 Scrape 설정을 조정하고, Prometheus는 Service의 Endpoint로 발견한 각 Pod에서 Metric을 수집합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl apply <span class="nt">-f</span> service-monitor.yml
-kubectl get servicemonitor spring-boot-metrics-monitor <span class="nt">-n</span> monitoring
-kubectl get services <span class="nt">-n</span> monitoring <span class="nt">-l</span> <span class="nv">app</span><span class="o">=</span>spring-boot-metrics-app
-</code></pre></div></div>
-
-<h2 id="10-요청-생성과-prometheus-확인">10. 요청 생성과 Prometheus 확인</h2>
-
-<hr />
-
-<p>Application Service에 Port Forwarding을 실행합니다. 명령을 실행한 Host에서만 Local 주소에 접근할 수 있습니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN: Terminal 1]</span>
-kubectl port-forward service/spring-boot-metrics-app-service   8080:80 <span class="nt">-n</span> monitoring
-</code></pre></div></div>
-
-<p>다른 Terminal에서 요청을 반복합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN: Terminal 2]</span>
-<span class="k">for </span>request <span class="k">in </span>1 2 3 4 5<span class="p">;</span> <span class="k">do
-  </span>curl <span class="nt">--fail</span> http://127.0.0.1:8080/hello
-  curl <span class="nt">--fail</span> <span class="s1">'http://127.0.0.1:8080/process?millis=100'</span>
-<span class="k">done
-</span>curl <span class="nt">--fail</span> http://127.0.0.1:8080/actuator/prometheus
-</code></pre></div></div>
-
-<p>Service 대상 Port Forwarding은 선택된 Pod 하나에 연결됩니다. 두 Replica의 Counter가 동일하게 증가해야 하는 것은 아닙니다.</p>
-
-<p>Prometheus Service 이름을 확인한 뒤 별도 Terminal에서 UI에 접근합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN: Terminal 3]</span>
-kubectl get services <span class="nt">-n</span> monitoring
-kubectl port-forward service/prometheus-stack-kube-prom-prometheus   9090:9090 <span class="nt">-n</span> monitoring
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">http://127.0.0.1:9090</code>의 Targets 화면에서 <code class="language-plaintext highlighter-rouge">spring-boot-metrics-monitor</code> 관련 Target과 <code class="language-plaintext highlighter-rouge">UP</code> 상태를 확인합니다. UI Version에 따라 메뉴는 <code class="language-plaintext highlighter-rouge">Status → Targets</code> 또는 <code class="language-plaintext highlighter-rouge">Target health</code>로 표시될 수 있습니다.</p>
-
-<p>15초 수집 주기 이후 Query 화면에서 다음 Metric을 확인합니다.</p>
-
-<pre><code class="language-promql">app_visitations_total{application="spring-boot-metrics-app"}
-</code></pre>
-
-<p>Timer는 다음 두 Metric을 각각 조회합니다.</p>
-
-<pre><code class="language-promql">app_process_latency_seconds_count{application="spring-boot-metrics-app"}
-</code></pre>
-
-<pre><code class="language-promql">app_process_latency_seconds_sum{application="spring-boot-metrics-app"}
-</code></pre>
-
-<p>Pod별로 Label 조합이 달라 각각의 시계열이 나타납니다. 누적값은 Process 재시작 시 초기화될 수 있으므로 계속 유지되는 업무 원장으로 사용하지 않습니다.</p>
-
-<h2 id="11-grafana-dashboard-생성">11. Grafana Dashboard 생성</h2>
-
-<hr />
-
-<p>Grafana Service를 Local Port로 연결합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN: 별도 Terminal]</span>
-kubectl port-forward service/prometheus-stack-grafana   3000:80 <span class="nt">-n</span> monitoring
-</code></pre></div></div>
-
-<p>Browser에서 <code class="language-plaintext highlighter-rouge">http://127.0.0.1:3000</code>에 접속해 다음 순서로 Panel을 만듭니다.</p>
-
-<ol>
-  <li>
-    <p>Dashboard 생성 메뉴에서 새 Dashboard와 Visualization을 추가합니다.</p>
-  </li>
-  <li>
-    <p>설치된 Prometheus Data Source를 선택합니다.</p>
-  </li>
-  <li>
-    <p>방문 횟수 Panel에 <code class="language-plaintext highlighter-rouge">app_visitations_total{application="spring-boot-metrics-app"}</code>을 입력합니다.</p>
-  </li>
-  <li>
-    <p>처리 횟수 Panel에 <code class="language-plaintext highlighter-rouge">app_process_latency_seconds_count{application="spring-boot-metrics-app"}</code>을 입력합니다.</p>
-  </li>
-  <li>
-    <p>총 처리 시간 Panel에 <code class="language-plaintext highlighter-rouge">app_process_latency_seconds_sum{application="spring-boot-metrics-app"}</code>을 입력하고 Unit을 seconds로 지정합니다.</p>
-  </li>
-  <li>
-    <p>최근 15분 등 요청이 발생한 시간 범위를 선택하고 Dashboard를 저장합니다.</p>
-  </li>
-</ol>
-
-<p>이 Panel들은 누적값 확인용입니다. 총 처리 시간은 평균 지연이나 p95가 아니며, p95 Panel을 만들려면 별도의 Histogram 또는 Percentile 설정이 필요합니다.</p>
-
-<h2 id="12-수집되지-않을-때-점검-순서">12. 수집되지 않을 때 점검 순서</h2>
-
-<hr />
-
-<table>
-  <thead>
-    <tr>
-      <th>증상</th>
-      <th>확인 대상</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Local Endpoint가 404</td>
-      <td>Actuator·Prometheus Registry 의존성, Exposure 설정</td>
-    </tr>
-    <tr>
-      <td>Endpoint가 401·403</td>
-      <td>Spring Security의 Metric Endpoint 접근 정책</td>
-    </tr>
-    <tr>
-      <td>Pod가 실행되지 않음</td>
-      <td>Image 이름·Tag·Architecture, Registry 인증, Resource·Event</td>
-    </tr>
-    <tr>
-      <td>Target 자체가 없음</td>
-      <td>Prometheus Selector, ServiceMonitor Namespace·Label, Service Label·Port 이름</td>
-    </tr>
-    <tr>
-      <td>Target이 DOWN</td>
-      <td>Endpoint 경로, Application Listen Port, NetworkPolicy, 연결·인증 Error</td>
-    </tr>
-    <tr>
-      <td>Prometheus에는 값이 있으나 Grafana는 비어 있음</td>
-      <td>Data Source, Query Label, 시간 범위</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>관리 Host에서 다음 명령으로 배포 상태와 Application Log를 확인합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl describe deployment spring-boot-metrics-app <span class="nt">-n</span> monitoring
-kubectl get events <span class="nt">-n</span> monitoring <span class="nt">--sort-by</span><span class="o">=</span>.metadata.creationTimestamp
-kubectl logs <span class="nt">-n</span> monitoring <span class="nt">-l</span> <span class="nv">app</span><span class="o">=</span>spring-boot-metrics-app   <span class="nt">--all-containers</span><span class="o">=</span><span class="nb">true</span> <span class="nt">--tail</span><span class="o">=</span>100 <span class="nt">--prefix</span><span class="o">=</span><span class="nb">true
-</span>kubectl get service spring-boot-metrics-app-service <span class="nt">-n</span> monitoring <span class="nt">-o</span> yaml
-kubectl get servicemonitor spring-boot-metrics-monitor <span class="nt">-n</span> monitoring <span class="nt">-o</span> yaml
-</code></pre></div></div>
-
-<p>Pod가 Ready이고 Metric Endpoint가 응답하더라도 ServiceMonitor가 선택되지 않으면 수집되지 않습니다. Application의 노출 상태와 Prometheus의 수집 설정을 각각 확인합니다.</p>
-
-<h2 id="참고-자료">참고 자료</h2>
-
-<hr />
-
-<ul>
-  <li>
-    <p><a href="https://docs.spring.io/spring-boot/reference/actuator/metrics.html">Spring Boot Metric과 Prometheus 연동</a></p>
-  </li>
-  <li>
-    <p><a href="https://docs.spring.io/spring-boot/reference/actuator/endpoints.html">Spring Boot Actuator Endpoint</a></p>
-  </li>
-  <li>
-    <p><a href="https://docs.micrometer.io/micrometer/reference/concepts/timers.html">Micrometer Timer</a></p>
-  </li>
-  <li>
-    <p><a href="https://docs.micrometer.io/micrometer/reference/concepts/distribution-summaries.html">Micrometer DistributionSummary</a></p>
-  </li>
-  <li>
-    <p><a href="https://docs.micrometer.io/micrometer/reference/concepts/histogram-quantiles.html">Micrometer Histogram과 Percentile</a></p>
-  </li>
-  <li>
-    <p><a href="https://prometheus-operator.dev/docs/platform/troubleshooting/">Prometheus Operator 수집 문제 점검</a></p>
-  </li>
-</ul>]]></content><author><name></name></author><category term="CloudNative" /><category term="AutoEverSW" /><category term="Monitoring" /><summary type="html"><![CDATA[Actuator와 Micrometer로 Spring Boot Metric을 노출하고 Kubernetes ServiceMonitor를 통해 수집한 뒤 Grafana에서 확인합니다]]></summary></entry><entry><title type="html">Jaeger와 OpenTelemetry로 Kubernetes 분산 추적</title><link href="https://hyn128.site/cloud-native-65-jaeger-opentelemetry-distributed-tracing/" rel="alternate" type="text/html" title="Jaeger와 OpenTelemetry로 Kubernetes 분산 추적" /><published>2026-10-12T00:00:00+09:00</published><updated>2026-10-12T00:00:00+09:00</updated><id>https://hyn128.site/cloud-native-65-jaeger-opentelemetry-distributed-tracing</id><content type="html" xml:base="https://hyn128.site/cloud-native-65-jaeger-opentelemetry-distributed-tracing/"><![CDATA[<h2 id="요약">요약</h2>
-
-<hr />
-
-<blockquote>
-  <p>분산 추적은 하나의 요청이 여러 Service를 통과하는 과정을 Trace와 Span으로 기록합니다. Application은 OpenTelemetry SDK로 Trace를 생성하고 OTLP로 Jaeger Collector에 전송합니다. Jaeger는 Trace를 저장하며 Query Service와 UI는 수집된 요청의 호출 순서, 소요 시간과 Error 구간을 조회합니다.</p>
-</blockquote>
-
-<h2 id="1-분산-추적이-필요한-이유">1. 분산 추적이 필요한 이유</h2>
-
-<hr />
-
-<p>Microservice 환경에서는 하나의 사용자 요청이 여러 Service를 거칠 수 있습니다.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Client
-  ↓
-Frontend
-  ↓
-Order API
-  ├── Payment Service
-  └── Inventory Service
-</code></pre></div></div>
-
-<p>전체 응답이 느리다는 사실만으로는 어느 Service에서 지연이 발생했는지 판단하기 어렵습니다. 분산 추적은 요청에 같은 Context를 전달하고 각 처리 구간을 Span으로 기록해 다음 질문에 답합니다.</p>
-
-<ul>
-  <li>
-    <p>요청이 어떤 Service를 거쳤는가</p>
-  </li>
-  <li>
-    <p>각 구간에서 얼마의 시간이 걸렸는가</p>
-  </li>
-  <li>
-    <p>Error 또는 지연이 처음 발생한 구간은 어디인가</p>
-  </li>
-  <li>
-    <p>Service 사이의 호출 관계는 어떻게 구성되는가</p>
-  </li>
-</ul>
-
-<h2 id="2-trace와-span">2. Trace와 Span</h2>
-
-<hr />
-
-<blockquote>
-  <p><strong>Trace</strong>는 하나의 요청이 시작부터 종료될 때까지 거친 전체 처리 흐름입니다.</p>
-</blockquote>
-
-<blockquote>
-  <p><strong>Span</strong>은 Trace를 구성하는 개별 작업 단위입니다. Service 호출, Database Query와 특정 Business Logic을 각각 Span으로 기록할 수 있습니다.</p>
-</blockquote>
-
-<blockquote>
-  <p><strong>Context</strong>는 Trace ID와 현재 Span 정보를 담고 다음 Service로 전달되는 정보입니다. Context가 전달돼야 여러 Service가 생성한 Span을 하나의 Trace로 연결할 수 있습니다.</p>
-</blockquote>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Trace: 사용자 주문 요청
-├── Span: Frontend 요청 처리
-├── Span: Order API 처리
-│   ├── Span: Payment Service 호출
-│   └── Span: Inventory Service 호출
-└── Span: 응답 반환
-</code></pre></div></div>
-
-<p>Trace ID는 전체 요청을 식별하고 Span ID는 개별 구간을 식별합니다. Parent Span ID는 호출 관계를 연결합니다.</p>
-
-<h2 id="3-jaeger-구성-요소">3. Jaeger 구성 요소</h2>
-
-<hr />
-
-<table>
-  <thead>
-    <tr>
-      <th>구성 요소</th>
-      <th>역할</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>OpenTelemetry SDK</td>
-      <td>Application에서 Trace와 Span을 생성하고 Context를 전달합니다.</td>
-    </tr>
-    <tr>
-      <td>Collector</td>
-      <td>OTLP로 전달된 Trace를 수신하고 처리한 뒤 Storage에 기록합니다.</td>
-    </tr>
-    <tr>
-      <td>Storage</td>
-      <td>Trace Data를 저장합니다.</td>
-    </tr>
-    <tr>
-      <td>Query Service</td>
-      <td>조건에 맞는 Trace를 Storage에서 조회합니다.</td>
-    </tr>
-    <tr>
-      <td>Jaeger UI</td>
-      <td>Service, Operation과 시간 범위로 Trace를 검색하고 Timeline을 시각화합니다.</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>이번 실습은 Collector, Query Service와 Memory Storage를 하나의 Process로 실행하는 Jaeger All-in-one 구성을 사용합니다.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Flask Application
-  ↓ OTLP gRPC :4317
-Jaeger Collector
-  ↓
-Memory Storage
-  ↓
-Jaeger Query Service
-  ↓ HTTP :16686
-Jaeger UI
-</code></pre></div></div>
-
-<p>Memory Storage의 Trace는 Jaeger Pod가 재시작되면 사라집니다. All-in-one과 Memory Storage는 기능 확인을 위한 실습 구성이고 장기 보관이나 고가용성을 제공하는 운영 구성은 아닙니다.</p>
-
-<h2 id="4-jaeger-version과-port">4. Jaeger Version과 Port</h2>
-
-<hr />
-
-<p>Jaeger v1은 2025년 12월 31일에 지원이 종료됐습니다. <code class="language-plaintext highlighter-rouge">jaegertracing/all-in-one:1.57.0</code>과 <code class="language-plaintext highlighter-rouge">COLLECTOR_OTLP_ENABLED</code> 같은 v1 예제 대신 Jaeger v2 Image를 사용합니다.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Port</th>
-      <th>Protocol</th>
-      <th>용도</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">4317</code></td>
-      <td>gRPC</td>
-      <td>OpenTelemetry OTLP Trace 수신</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">4318</code></td>
-      <td>HTTP</td>
-      <td>OpenTelemetry OTLP HTTP <code class="language-plaintext highlighter-rouge">/v1/traces</code> 수신</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">16686</code></td>
-      <td>HTTP</td>
-      <td>Jaeger Query Service와 Web UI</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>실습 Image는 결과가 임의로 바뀌지 않도록 <code class="language-plaintext highlighter-rouge">cr.jaegertracing.io/jaegertracing/jaeger:2.22.0</code>으로 고정합니다.</p>
-
-<h2 id="5-실행-위치와-사전-조건">5. 실행 위치와 사전 조건</h2>
-
-<hr />
-
-<table>
-  <thead>
-    <tr>
-      <th>표기</th>
-      <th>실행 위치</th>
-      <th>주요 작업</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">[ADMIN]</code></td>
-      <td><code class="language-plaintext highlighter-rouge">kubectl</code>이 설정된 관리 Host</td>
-      <td>Manifest 작성·적용, 상태 확인과 Port Forwarding</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">[BUILD]</code></td>
-      <td>Docker를 실행할 수 있는 Build Host</td>
-      <td>Flask Image Build와 Registry Push</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">[BROWSER]</code></td>
-      <td>관리자가 사용하는 Browser</td>
-      <td>Jaeger UI에서 Trace 검색</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>다음 조건을 먼저 확인합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl cluster-info
-kubectl get nodes
-kubectl auth can-i create deployments.apps <span class="nt">--namespace</span> observability
-kubectl auth can-i create services <span class="nt">--namespace</span> observability
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">yes</code>가 출력되지 않으면 해당 Namespace에 Deployment와 Service를 생성할 권한이 필요합니다.</p>
-
-<h2 id="6-jaeger-v2-all-in-one-배포">6. Jaeger v2 All-in-one 배포</h2>
-
-<hr />
-
-<p><code class="language-plaintext highlighter-rouge">jaeger-all-in-one.yaml</code>에 Namespace, Deployment와 두 Service를 작성합니다. 하나의 Jaeger Pod를 사용하지만 Trace 수집 경로와 UI 조회 경로를 구분하기 위해 Service를 분리합니다.</p>
-
-<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">apiVersion</span><span class="pi">:</span> <span class="s">v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Namespace</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">observability</span>
-<span class="nn">---</span>
-<span class="na">apiVersion</span><span class="pi">:</span> <span class="s">apps/v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Deployment</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">jaeger</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">observability</span>
-  <span class="na">labels</span><span class="pi">:</span>
-    <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">jaeger</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">replicas</span><span class="pi">:</span> <span class="m">1</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">matchLabels</span><span class="pi">:</span>
-      <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">jaeger</span>
-  <span class="na">template</span><span class="pi">:</span>
-    <span class="na">metadata</span><span class="pi">:</span>
-      <span class="na">labels</span><span class="pi">:</span>
-        <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">jaeger</span>
-    <span class="na">spec</span><span class="pi">:</span>
-      <span class="na">containers</span><span class="pi">:</span>
-        <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">jaeger</span>
-          <span class="na">image</span><span class="pi">:</span> <span class="s">cr.jaegertracing.io/jaegertracing/jaeger:2.22.0</span>
-          <span class="na">ports</span><span class="pi">:</span>
-            <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">otlp-grpc</span>
-              <span class="na">containerPort</span><span class="pi">:</span> <span class="m">4317</span>
-            <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">otlp-http</span>
-              <span class="na">containerPort</span><span class="pi">:</span> <span class="m">4318</span>
-            <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">query-http</span>
-              <span class="na">containerPort</span><span class="pi">:</span> <span class="m">16686</span>
-          <span class="na">resources</span><span class="pi">:</span>
-            <span class="na">requests</span><span class="pi">:</span>
-              <span class="na">cpu</span><span class="pi">:</span> <span class="s2">"</span><span class="s">100m"</span>
-              <span class="na">memory</span><span class="pi">:</span> <span class="s2">"</span><span class="s">256Mi"</span>
-            <span class="na">limits</span><span class="pi">:</span>
-              <span class="na">cpu</span><span class="pi">:</span> <span class="s2">"</span><span class="s">500m"</span>
-              <span class="na">memory</span><span class="pi">:</span> <span class="s2">"</span><span class="s">512Mi"</span>
-<span class="nn">---</span>
-<span class="na">apiVersion</span><span class="pi">:</span> <span class="s">v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Service</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">jaeger-collector</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">observability</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">type</span><span class="pi">:</span> <span class="s">ClusterIP</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">jaeger</span>
-  <span class="na">ports</span><span class="pi">:</span>
-    <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">otlp-grpc</span>
-      <span class="na">port</span><span class="pi">:</span> <span class="m">4317</span>
-      <span class="na">targetPort</span><span class="pi">:</span> <span class="s">otlp-grpc</span>
-    <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">otlp-http</span>
-      <span class="na">port</span><span class="pi">:</span> <span class="m">4318</span>
-      <span class="na">targetPort</span><span class="pi">:</span> <span class="s">otlp-http</span>
-<span class="nn">---</span>
-<span class="na">apiVersion</span><span class="pi">:</span> <span class="s">v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Service</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">jaeger-query</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">observability</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">type</span><span class="pi">:</span> <span class="s">ClusterIP</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">jaeger</span>
-  <span class="na">ports</span><span class="pi">:</span>
-    <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">query-http</span>
-      <span class="na">port</span><span class="pi">:</span> <span class="m">16686</span>
-      <span class="na">targetPort</span><span class="pi">:</span> <span class="s">query-http</span>
-</code></pre></div></div>
-
-<p>Manifest를 적용하고 Rollout 상태를 확인합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl apply <span class="nt">-f</span> jaeger-all-in-one.yaml
-kubectl rollout status deployment/jaeger <span class="nt">-n</span> observability
-kubectl get pods,services,endpoints <span class="nt">-n</span> observability
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">jaeger-collector</code> Endpoint에는 <code class="language-plaintext highlighter-rouge">4317</code>, <code class="language-plaintext highlighter-rouge">4318</code>이 표시되고 <code class="language-plaintext highlighter-rouge">jaeger-query</code> Endpoint에는 <code class="language-plaintext highlighter-rouge">16686</code>이 표시돼야 합니다.</p>
-
-<h2 id="7-flask-application-계측">7. Flask Application 계측</h2>
-
-<hr />
-
-<h3 id="71-package-구성">7.1 Package 구성</h3>
-
-<p><code class="language-plaintext highlighter-rouge">requirements.txt</code>를 작성합니다.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Flask
-opentelemetry-api
-opentelemetry-sdk
-opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-instrumentation-flask
-</code></pre></div></div>
-
-<table>
-  <thead>
-    <tr>
-      <th>Package</th>
-      <th>역할</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">opentelemetry-api</code></td>
-      <td>Trace와 Span을 생성하는 공통 API를 제공합니다.</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">opentelemetry-sdk</code></td>
-      <td>Tracer Provider, Processor와 Export 동작을 구현합니다.</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">opentelemetry-exporter-otlp-proto-grpc</code></td>
-      <td>Trace를 OTLP gRPC로 Collector에 전송합니다.</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">opentelemetry-instrumentation-flask</code></td>
-      <td>Flask 요청을 자동으로 계측합니다.</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3 id="72-application-작성">7.2 Application 작성</h3>
-
-<p><code class="language-plaintext highlighter-rouge">app.py</code>를 작성합니다.</p>
-
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">import</span> <span class="nn">time</span>
-
-<span class="kn">from</span> <span class="nn">flask</span> <span class="kn">import</span> <span class="n">Flask</span>
-<span class="kn">from</span> <span class="nn">opentelemetry</span> <span class="kn">import</span> <span class="n">trace</span>
-<span class="kn">from</span> <span class="nn">opentelemetry.exporter.otlp.proto.grpc.trace_exporter</span> <span class="kn">import</span> <span class="n">OTLPSpanExporter</span>
-<span class="kn">from</span> <span class="nn">opentelemetry.instrumentation.flask</span> <span class="kn">import</span> <span class="n">FlaskInstrumentor</span>
-<span class="kn">from</span> <span class="nn">opentelemetry.sdk.resources</span> <span class="kn">import</span> <span class="n">Resource</span>
-<span class="kn">from</span> <span class="nn">opentelemetry.sdk.trace</span> <span class="kn">import</span> <span class="n">TracerProvider</span>
-<span class="kn">from</span> <span class="nn">opentelemetry.sdk.trace.export</span> <span class="kn">import</span> <span class="n">BatchSpanProcessor</span>
-
-<span class="n">resource</span> <span class="o">=</span> <span class="n">Resource</span><span class="p">.</span><span class="n">create</span><span class="p">({</span><span class="s">"service.name"</span><span class="p">:</span> <span class="s">"sample-python-api"</span><span class="p">})</span>
-<span class="n">provider</span> <span class="o">=</span> <span class="n">TracerProvider</span><span class="p">(</span><span class="n">resource</span><span class="o">=</span><span class="n">resource</span><span class="p">)</span>
-<span class="n">processor</span> <span class="o">=</span> <span class="n">BatchSpanProcessor</span><span class="p">(</span>
-    <span class="n">OTLPSpanExporter</span><span class="p">(</span>
-        <span class="n">endpoint</span><span class="o">=</span><span class="s">"http://jaeger-collector.observability.svc.cluster.local:4317"</span><span class="p">,</span>
-        <span class="n">insecure</span><span class="o">=</span><span class="bp">True</span><span class="p">,</span>
-    <span class="p">)</span>
-<span class="p">)</span>
-<span class="n">provider</span><span class="p">.</span><span class="n">add_span_processor</span><span class="p">(</span><span class="n">processor</span><span class="p">)</span>
-<span class="n">trace</span><span class="p">.</span><span class="n">set_tracer_provider</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
-<span class="n">tracer</span> <span class="o">=</span> <span class="n">trace</span><span class="p">.</span><span class="n">get_tracer</span><span class="p">(</span><span class="n">__name__</span><span class="p">)</span>
-
-<span class="n">app</span> <span class="o">=</span> <span class="n">Flask</span><span class="p">(</span><span class="n">__name__</span><span class="p">)</span>
-<span class="n">FlaskInstrumentor</span><span class="p">().</span><span class="n">instrument_app</span><span class="p">(</span><span class="n">app</span><span class="p">)</span>
-
-
-<span class="o">@</span><span class="n">app</span><span class="p">.</span><span class="n">route</span><span class="p">(</span><span class="s">"/"</span><span class="p">)</span>
-<span class="k">def</span> <span class="nf">hello</span><span class="p">():</span>
-    <span class="k">with</span> <span class="n">tracer</span><span class="p">.</span><span class="n">start_as_current_span</span><span class="p">(</span><span class="s">"business-logic-span"</span><span class="p">):</span>
-        <span class="n">time</span><span class="p">.</span><span class="n">sleep</span><span class="p">(</span><span class="mf">0.1</span><span class="p">)</span>
-        <span class="k">return</span> <span class="s">"Hello Jaeger in Kubernetes!</span><span class="se">\n</span><span class="s">"</span>
-
-
-<span class="k">if</span> <span class="n">__name__</span> <span class="o">==</span> <span class="s">"__main__"</span><span class="p">:</span>
-    <span class="n">app</span><span class="p">.</span><span class="n">run</span><span class="p">(</span><span class="n">host</span><span class="o">=</span><span class="s">"0.0.0.0"</span><span class="p">,</span> <span class="n">port</span><span class="o">=</span><span class="mi">8080</span><span class="p">)</span>
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">service.name</code>은 Jaeger UI의 Service 목록에 표시할 논리적인 Application 이름입니다. Flask 자동 계측은 HTTP 요청 Span을 만들고 <code class="language-plaintext highlighter-rouge">business-logic-span</code>은 Application 내부 처리 구간을 별도 Span으로 기록합니다.</p>
-
-<p>OTLP gRPC는 실습 Cluster 내부의 평문 통신이므로 <code class="language-plaintext highlighter-rouge">insecure=True</code>를 사용합니다. Cluster 밖이나 신뢰할 수 없는 Network를 통과한다면 TLS와 인증을 구성해야 합니다.</p>
-
-<h2 id="8-container-image-build와-push">8. Container Image Build와 Push</h2>
-
-<hr />
-
-<p><code class="language-plaintext highlighter-rouge">Dockerfile</code>을 작성합니다.</p>
-
-<div class="language-dockerfile highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">FROM</span><span class="s"> python:3.11-slim</span>
-
-<span class="k">WORKDIR</span><span class="s"> /app</span>
-
-<span class="k">COPY</span><span class="s"> requirements.txt .</span>
-<span class="k">RUN </span>pip <span class="nb">install</span> <span class="nt">--no-cache-dir</span> <span class="nt">-r</span> requirements.txt
-
-<span class="k">COPY</span><span class="s"> app.py .</span>
-
-<span class="k">EXPOSE</span><span class="s"> 8080</span>
-
-<span class="k">CMD</span><span class="s"> ["python", "app.py"]</span>
-</code></pre></div></div>
-
-<p>Registry 사용자 이름과 Tag를 실제 값으로 바꿔 Image를 Build하고 Push합니다. Password나 Access Token은 명령 인자, Source Code와 문서에 직접 작성하지 않습니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [BUILD]</span>
-<span class="nv">TRACE_IMAGE_REGISTRY_USER</span><span class="o">=</span><span class="s2">"&lt;CONTAINER_REGISTRY_USERNAME&gt;"</span>
-<span class="nv">TRACE_IMAGE_TAG</span><span class="o">=</span><span class="s2">"&lt;TAG&gt;"</span>
-
-docker build <span class="se">\</span>
-  <span class="nt">-t</span> <span class="s2">"</span><span class="k">${</span><span class="nv">TRACE_IMAGE_REGISTRY_USER</span><span class="k">}</span><span class="s2">/jaeger-sample-api:</span><span class="k">${</span><span class="nv">TRACE_IMAGE_TAG</span><span class="k">}</span><span class="s2">"</span> <span class="nb">.</span>
-
-docker login
-
-docker push <span class="se">\</span>
-  <span class="s2">"</span><span class="k">${</span><span class="nv">TRACE_IMAGE_REGISTRY_USER</span><span class="k">}</span><span class="s2">/jaeger-sample-api:</span><span class="k">${</span><span class="nv">TRACE_IMAGE_TAG</span><span class="k">}</span><span class="s2">"</span>
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">&lt;TAG&gt;</code>에는 <code class="language-plaintext highlighter-rouge">latest</code>보다 <code class="language-plaintext highlighter-rouge">1.0.0</code>이나 Commit SHA처럼 배포한 Image를 구분할 수 있는 값을 사용합니다.</p>
-
-<h2 id="9-sample-api-배포">9. Sample API 배포</h2>
-
-<hr />
-
-<p><code class="language-plaintext highlighter-rouge">sample-api.yaml</code>을 작성합니다. <code class="language-plaintext highlighter-rouge">image</code> 값을 앞에서 Push한 Image로 변경해야 합니다.</p>
-
-<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">apiVersion</span><span class="pi">:</span> <span class="s">apps/v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Deployment</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">sample-api</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">observability</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">replicas</span><span class="pi">:</span> <span class="m">1</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">matchLabels</span><span class="pi">:</span>
-      <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">sample-api</span>
-  <span class="na">template</span><span class="pi">:</span>
-    <span class="na">metadata</span><span class="pi">:</span>
-      <span class="na">labels</span><span class="pi">:</span>
-        <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">sample-api</span>
-    <span class="na">spec</span><span class="pi">:</span>
-      <span class="na">containers</span><span class="pi">:</span>
-        <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">api</span>
-          <span class="na">image</span><span class="pi">:</span> <span class="s">&lt;CONTAINER_REGISTRY_USERNAME&gt;/jaeger-sample-api:&lt;TAG&gt;</span>
-          <span class="na">ports</span><span class="pi">:</span>
-            <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">http</span>
-              <span class="na">containerPort</span><span class="pi">:</span> <span class="m">8080</span>
-          <span class="na">resources</span><span class="pi">:</span>
-            <span class="na">requests</span><span class="pi">:</span>
-              <span class="na">cpu</span><span class="pi">:</span> <span class="s2">"</span><span class="s">50m"</span>
-              <span class="na">memory</span><span class="pi">:</span> <span class="s2">"</span><span class="s">64Mi"</span>
-            <span class="na">limits</span><span class="pi">:</span>
-              <span class="na">cpu</span><span class="pi">:</span> <span class="s2">"</span><span class="s">250m"</span>
-              <span class="na">memory</span><span class="pi">:</span> <span class="s2">"</span><span class="s">256Mi"</span>
-<span class="nn">---</span>
-<span class="na">apiVersion</span><span class="pi">:</span> <span class="s">v1</span>
-<span class="na">kind</span><span class="pi">:</span> <span class="s">Service</span>
-<span class="na">metadata</span><span class="pi">:</span>
-  <span class="na">name</span><span class="pi">:</span> <span class="s">sample-api</span>
-  <span class="na">namespace</span><span class="pi">:</span> <span class="s">observability</span>
-<span class="na">spec</span><span class="pi">:</span>
-  <span class="na">type</span><span class="pi">:</span> <span class="s">ClusterIP</span>
-  <span class="na">selector</span><span class="pi">:</span>
-    <span class="na">app.kubernetes.io/name</span><span class="pi">:</span> <span class="s">sample-api</span>
-  <span class="na">ports</span><span class="pi">:</span>
-    <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">http</span>
-      <span class="na">port</span><span class="pi">:</span> <span class="m">80</span>
-      <span class="na">targetPort</span><span class="pi">:</span> <span class="s">http</span>
-</code></pre></div></div>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl apply <span class="nt">-f</span> sample-api.yaml
-kubectl rollout status deployment/sample-api <span class="nt">-n</span> observability
-kubectl get pods,services,endpoints <span class="nt">-n</span> observability <span class="nt">-o</span> wide
-</code></pre></div></div>
-
-<p><code class="language-plaintext highlighter-rouge">ImagePullBackOff</code>가 발생하면 Image 이름과 Tag, Registry 공개 범위, <code class="language-plaintext highlighter-rouge">imagePullSecrets</code>를 확인합니다.</p>
-
-<h2 id="10-요청을-생성하고-trace-확인">10. 요청을 생성하고 Trace 확인</h2>
-
-<hr />
-
-<h3 id="101-sample-api-요청">10.1 Sample API 요청</h3>
-
-<p>첫 번째 Terminal에서 Sample API Service를 Local Port로 전달합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN: TERMINAL 1]</span>
-kubectl port-forward service/sample-api 8080:80 <span class="nt">-n</span> observability
-</code></pre></div></div>
-
-<p>두 번째 Terminal에서 여러 번 요청을 보냅니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN: TERMINAL 2]</span>
-<span class="k">for </span>request <span class="k">in </span>1 2 3 4 5<span class="p">;</span> <span class="k">do
-  </span>curl <span class="nt">--fail</span> <span class="nt">--silent</span> <span class="nt">--show-error</span> http://127.0.0.1:8080/
-<span class="k">done</span>
-</code></pre></div></div>
-
-<p>Application이 Collector로 Trace를 전송하지 못하면 Pod Log를 확인합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl logs deployment/sample-api <span class="nt">-n</span> observability
-kubectl logs deployment/jaeger <span class="nt">-n</span> observability
-</code></pre></div></div>
-
-<h3 id="102-jaeger-ui-접근">10.2 Jaeger UI 접근</h3>
-
-<p>Jaeger UI는 ClusterIP로 유지하고 Port Forwarding으로 접근합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl port-forward service/jaeger-query 16686:16686 <span class="nt">-n</span> observability
-</code></pre></div></div>
-
-<p>Browser에서 <code class="language-plaintext highlighter-rouge">http://127.0.0.1:16686</code>에 접속한 뒤 다음 순서로 확인합니다.</p>
-
-<ol>
-  <li>
-    <p><code class="language-plaintext highlighter-rouge">Service</code>에서 <code class="language-plaintext highlighter-rouge">sample-python-api</code>를 선택합니다.</p>
-  </li>
-  <li>
-    <p><code class="language-plaintext highlighter-rouge">Find Traces</code>를 실행합니다.</p>
-  </li>
-  <li>
-    <p>Trace를 선택해 Flask 요청 Span과 <code class="language-plaintext highlighter-rouge">business-logic-span</code>의 Parent·Child 관계를 확인합니다.</p>
-  </li>
-  <li>
-    <p>각 Span의 시작 시각, Duration과 Tag를 확인합니다.</p>
-  </li>
-</ol>
-
-<p>요청 직후 Service가 보이지 않으면 잠시 기다린 뒤 다시 조회하고 Application과 Jaeger Log에서 OTLP 전송 Error를 확인합니다.</p>
-
-<h2 id="11-nodeport-선택지와-주의-사항">11. NodePort 선택지와 주의 사항</h2>
-
-<hr />
-
-<p>Port Forwarding을 유지할 수 없는 실습 환경에서는 Sample API를 NodePort로 변경할 수 있습니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl patch service sample-api <span class="nt">-n</span> observability <span class="se">\</span>
-  <span class="nt">--type</span> merge <span class="se">\</span>
-  <span class="nt">--patch</span> <span class="s1">'{"spec":{"type":"NodePort"}}'</span>
-
-kubectl get service sample-api <span class="nt">-n</span> observability
-</code></pre></div></div>
-
-<p>NodePort를 사용하면 Node Network에 접근 가능한 다른 Host도 Service에 접속할 수 있습니다. 방화벽과 접근 가능한 Network 범위를 확인해야 합니다. 실습이 끝나면 ClusterIP로 복구합니다.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># [ADMIN]</span>
-kubectl patch service sample-api <span class="nt">-n</span> observability <span class="se">\</span>
-  <span class="nt">--type</span> merge <span class="se">\</span>
-  <span class="nt">--patch</span> <span class="s1">'{"spec":{"type":"ClusterIP"}}'</span>
-</code></pre></div></div>
-
-<p>Jaeger UI는 Trace에 포함된 Service 이름, Route와 Attribute를 노출할 수 있으므로 인증 없이 외부에 공개하지 않습니다.</p>
-
-<h2 id="12-운영-환경으로-확장할-때-확인할-항목">12. 운영 환경으로 확장할 때 확인할 항목</h2>
-
-<hr />
-
-<ul>
-  <li>
-    <p>OpenTelemetry Operator 또는 Jaeger Helm Chart로 수명 주기를 관리합니다.</p>
-  </li>
-  <li>
-    <p>Memory Storage 대신 운영 요구 사항에 맞는 영구 Storage를 구성합니다.</p>
-  </li>
-  <li>
-    <p>Collector와 Query Service를 분리하고 Replica, Resource와 고가용성을 설계합니다.</p>
-  </li>
-  <li>
-    <p>OTLP Endpoint와 Jaeger UI에 TLS, 인증, Network Policy와 접근 제어를 적용합니다.</p>
-  </li>
-  <li>
-    <p>Sampling 정책으로 수집량, Storage 사용량과 비용을 제어합니다.</p>
-  </li>
-  <li>
-    <p>Trace Attribute에 Password, Token, 개인정보와 민감한 Request Body를 기록하지 않습니다.</p>
-  </li>
-</ul>
-
-<blockquote>
-  <p><strong>최종 정리</strong></p>
-  <ul>
-    <li>
-      <p>Trace는 하나의 요청 전체를 나타내고 Span은 요청을 구성하는 개별 처리 구간입니다.</p>
-    </li>
-    <li>
-      <p>OpenTelemetry SDK는 Flask 요청과 사용자 정의 작업을 계측해 OTLP로 Jaeger Collector에 전송합니다.</p>
-    </li>
-    <li>
-      <p>Jaeger All-in-one과 Memory Storage는 실습에 적합하지만 Pod 재시작 시 Trace가 사라집니다.</p>
-    </li>
-    <li>
-      <p>Application 요청을 생성한 뒤 Jaeger UI에서 Service, Trace와 Span의 Duration을 확인해야 전체 흐름을 검증할 수 있습니다.</p>
-    </li>
-  </ul>
-</blockquote>
-
-<h2 id="참고-자료">참고 자료</h2>
-
-<hr />
-
-<ul>
-  <li>
-    <p><a href="https://www.jaegertracing.io/docs/2.22/getting-started/">Jaeger v2 Getting Started</a></p>
-  </li>
-  <li>
-    <p><a href="https://www.jaegertracing.io/docs/2.22/deployment/kubernetes/">Jaeger Kubernetes 배포</a></p>
-  </li>
-  <li>
-    <p><a href="https://www.jaegertracing.io/download/">Jaeger Download와 Version 상태</a></p>
-  </li>
-  <li>
-    <p><a href="https://opentelemetry.io/docs/languages/python/instrumentation/">OpenTelemetry Python Instrumentation</a></p>
-  </li>
-  <li>
-    <p><a href="https://opentelemetry.io/docs/specs/semconv/">OpenTelemetry Semantic Conventions</a></p>
-  </li>
-</ul>]]></content><author><name></name></author><category term="CloudNative" /><category term="AutoEverSW" /><category term="Monitoring" /><summary type="html"><![CDATA[Jaeger v2 All-in-one과 OpenTelemetry로 Flask Application을 계측하고 Kubernetes에서 Trace를 전송·조회하는 과정을 정리합니다]]></summary></entry></feed>
+<p>설치가 끊기면 <code class="language-plaintext highlighter-rouge">wpasupplicant</code>나 <code class="language-plaintext highlighter-rouge">openssh-server</code>처럼 당연히 있을 것 같은 패키지도 빠질 수 있다는 것을 알았기 때문에, 인터넷이 없을 때를 대비해 amd64용 <code class="language-plaintext highlighter-rouge">wpasupplicant</code>와 <code class="language-plaintext highlighter-rouge">libpcsclite1</code> deb를 설치 USB에 같이 넣어 두기로 했습니다. 다음 노트북을 설치할 때는 같은 상황이 와도 바로 넘어갈 수 있을 것 같습니다.</p>]]></content><author><name></name></author><category term="TroubleShooting" /><category term="Ubuntu" /><category term="Linux" /><summary type="html"><![CDATA[갤럭시북에 Ubuntu 24.04 Server를 설치하다 설치기가 중간에 멈춘 뒤, 다시 설치하지 않고 설치 USB의 셸에서 디스크로 들어가 계정과 호스트 이름, 네트워크를 채우고, 빠진 와이파이 패키지를 USB로 옮겨 설치해 살린 기록]]></summary></entry></feed>
